@@ -786,8 +786,8 @@ def build_about(L):
 
 
 # ------------------------------------------------------------------ 02 projects: two wide cards per row (fixed pixel width so they stack on narrow screens)
-CARD_W = 392          # two cards + the 48 px gap = 832 px, the width GitHub's README column allows
-GUTTER_W = 48
+CARD_W = 392          # two cards with a narrow center gap, centered in GitHub's README column
+GUTTER_W = 20
 CARD_GAP_V = 24       # vertical gap between the card rows (flat background under each card)
 CARD_C = CARD_W + GUTTER_W // 2     # every card image is the same size: the card plus half of the 72 px gap on its inner side (flat background)
 CARD_H = [0]
@@ -1289,11 +1289,15 @@ def build_readme(code):
     def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div>"
 
     out = ['<a id="top" name="top"></a>']
-    language_cells = "".join(
-        f'<td width="33.33%" align="center"><a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="66%" alt="{LANG_BTN[c]}"/></a></td>'
-        for c in ("en", "tr", "ar")
+    language_buttons = (
+        '<div align="center">'
+        + '&emsp;&emsp;&emsp;'.join(
+            f'<a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="18%" alt="{LANG_BTN[c]}"/></a>'
+            for c in ("en", "tr", "ar")
+        )
+        + '</div>'
     )
-    out.append(f'<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr>{language_cells}</tr></table>')
+    out.append(language_buttons)
     if HERO["mode"] == "banner":
         out.append('<div align="center"><img src="assets/hero-top.svg" width="600" alt=""/></div>')
         out.append(f'<div align="center"><img src="assets/azza-coding-room.gif" width="600" alt="{L["alt_hero"]}"/></div>')
@@ -1315,8 +1319,9 @@ def build_readme(code):
     div()
     out.append(head("projects"))
     cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', CARD_C, f'{gh}/{pr["repo"]}') for pr in PROJECTS]
-    for i in (0, 2, 4): out.append(center(cards[i], cards[i + 1]))
-    div()
+    for i in (0, 2, 4):
+        out.append(center(cards[i], cards[i + 1]))
+        div()
     out.append(head("skills"))
     items = skill_items()
     out.append(row(img(f"{p}skills-top.svg", L["inventory_title"])))
@@ -1357,8 +1362,8 @@ def build_readme(code):
     out.append(row(*[img(f"{p}btn-{n}.svg", f"{n} {lab}", f"{pc}%", href) for (n, lab, _, _, href), pc in zip(contact_items(L), contact_pcts())]))
     out.append(row(img(f"{p}footer.svg", f'{L["thanks"]} {L["footer"]}')))
     with open(os.path.join(ROOT, L["file"]), "w", encoding="utf-8") as f:
-        # Blank lines make GitHub close each HTML block before rendering the next panel.
-        f.write("\n\n".join(out) + "\n")
+        # Keep the language pills directly against the hero; separate other image blocks for GitHub Markdown.
+        f.write(out[0] + "\n\n" + out[1] + "\n" + out[2] + "\n\n" + "\n\n".join(out[3:]) + "\n")
 
 
 # ------------------------------------------------------------------ checks and cleanup
