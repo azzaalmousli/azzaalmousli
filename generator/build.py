@@ -810,8 +810,8 @@ def build_about(L):
 
 
 # ------------------------------------------------------------------ 02 projects: two wide cards per row (fixed pixel width so they stack on narrow screens)
-CARD_W = 380          # two cards + the 72 px gutter = 832 px, the width GitHub's README column allows
-GUTTER_W = 72
+CARD_W = 380          # Pair fits inside GitHub's ~815 px README content column.
+GUTTER_W = 16         # Small clear gap between the two cards.
 CARD_H = [0]
 LCODE = [None]
 
@@ -850,7 +850,6 @@ def build_cards(L):
     H = H0 + 6
     CARD_H[0] = H
     bw_ = _btn_w(L)
-    tl = None
     for p in PROJECTS:
         info = L["projects"][p["id"]]
         odd = int(p["n"]) % 2 == 1
@@ -874,14 +873,7 @@ def build_cards(L):
         ty0 = y + 8
         for cx_, cy_, w, t in chips:
             body += rect(ix + 8 + cx_, ty0 + cy_, w, 20, 7, PURPLE, "#6d4aa0", 1.5) + T(ix + 8 + cx_ + w / 2, ty0 + cy_ + 14.5, t, 11, CT, "bold", "middle")
-        defs_ = ""
-        if p["n"] == "03":                                   # row 2, left card: its gutter is the vertical leg of Byte's route
-            defs_, _bw = byte_def()
-            tl = byte_timeline(RTL, 2 * CARD_W + GUTTER_W, H)
-            sx = GUTTER_W / 2 if RTL else CARD_W + GUTTER_W / 2
-            body += (f'<path d="M{sx} 0V{H}" stroke="{LILAC}" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="square"/>'
-                     + byte_layer(tl, RTL, CARD_W if RTL else 0, CORR_H, LCODE[0]))
-        put(f"card-{p['n']}.svg", svg(CW, H, body, defs_))
+        put(f"card-{p['n']}.svg", svg(CW, H, body))
 
 
 
@@ -1318,8 +1310,10 @@ def build_readme(code):
         return f'<a href="{href}">{t}</a>' if href else t
 
     def anchor(i): return f'<a id="{i}" name="{i}"></a>'
-    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div><br/>"
-    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div><br/>"
+    # Blank lines terminate GitHub's raw-HTML blocks. The two explicit breaks
+    # add visible breathing room between image-only sections and card rows.
+    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div><br/><br/>"
+    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div><br/><br/>"
 
     out = ['<a id="top" name="top"></a>']
     out.append(row(*[f'<a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="33.3%" align="top" alt="{LANGS[c]["switch_label"]}"/></a>' for c in LANGS]))
@@ -1387,7 +1381,7 @@ def build_readme(code):
     out.append(row(*[img(f"{p}btn-{n}.svg", f"{n} {lab}", f"{pc}%", href) for (n, lab, _, _, href), pc in zip(contact_items(L), contact_pcts())]))
     out.append(row(img(f"{p}footer.svg", f'{L["thanks"]} {L["footer"]}')))
     with open(os.path.join(ROOT, L["file"]), "w", encoding="utf-8") as f:
-        f.write("\n".join(out) + "\n")
+        f.write("\n\n".join(out) + "\n")
 
 
 # ------------------------------------------------------------------ checks and cleanup
