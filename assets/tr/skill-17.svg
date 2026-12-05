@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="94" viewBox="0 0 100 94" font-family="'Segoe UI','Helvetica Neue',Tahoma,'Noto Sans Arabic','DejaVu Sans',Arial,sans-serif"><style>
+.tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.fl{animation:fl 3.4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sw{animation:sw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sw{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.pu{animation:pu 2.4s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
+.gl{animation:gl 3.2s ease-in-out infinite}
+@keyframes gl{0%,100%{opacity:.35}50%{opacity:.8}}
+.hb{animation:hb 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(1)}}
+.da{animation:da 1.6s linear infinite}
+@keyframes da{to{stroke-dashoffset:-24}}
+.kb{animation:kb 11s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cs{animation:cs 5s linear infinite}
+@keyframes cs{to{transform:translateY(-112px)}}
+.cs2{animation:cs2 6s linear infinite}
+@keyframes cs2{to{transform:translateY(-54px)}}
+.eq{animation:eq 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.st{animation:st 2.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(4px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-8px)}}
+.rot{animation:rot 12s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.dr{animation:dr 7s ease-in-out infinite}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+</style><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231952"/><stop offset="1" stop-color="#2d2063"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeefb"/><stop offset="1" stop-color="#e9c8f6"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde6ee"/><stop offset="1" stop-color="#f6cff3"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2470"/><stop offset="1" stop-color="#1b1448"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b0"/><stop offset="1" stop-color="#f0b86e"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#b99ae0" stroke-opacity=".10"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".16"/></pattern><linearGradient id="py" x1="0" y1="0" x2="1" y2="1"><stop offset=".5" stop-color="#4b8bbe"/><stop offset=".5" stop-color="#ffd43b"/></linearGradient><linearGradient id="java" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#ff5a3c"/><stop offset=".42" stop-color="#ffa726"/></linearGradient></defs><rect width="100" height="94" fill="#231952"/><rect width="100" height="94" fill="#b79ae6"/><rect width="100" height="94" fill="url(#grid)"/><rect x="85" y="0" width="5" height="94" fill="#3a2a78"/><rect x="76.5" y="0" width="2.5" height="94" fill="#8f67bf"/><rect x="90" y="0" width="10" height="94" fill="url(#pg)"/><path d="M16 5L64 5L64 10L69 10L69 15L74 15L74 79L69 79L69 84L64 84L64 89L16 89L16 84L11 84L11 79L6 79L6 15L11 15L11 10L16 10Z" fill="url(#navy)" stroke="#3a2a78" stroke-width="2.5" stroke-linejoin="miter" shape-rendering="crispEdges"/><path d="M18 9L62 9L62 13L66 13L66 17L70 17L70 77L66 77L66 81L62 81L62 85L18 85L18 81L14 81L14 77L10 77L10 17L14 17L14 13L18 13Z" fill="none" stroke="#b99ae0" stroke-width="1" stroke-linejoin="miter" shape-rendering="crispEdges" opacity=".45"/><circle cx="40" cy="36" r="24" fill="#ff4b4b" opacity=".15"/><g class="fl" style="animation-delay:1.45s"><svg x="22" y="16" width="36" height="36" viewBox="0 0 24 24"><g fill="#ff4b4b"><path d="m16.673 11.32 6.862-3.618c.233-.136.554.12.442.387L20.463 17.1zm-8.556-.229 3.473-5.187c.203-.328.578-.316.793-.028l7.886 11.75zm-3.375 7.25c-.28 0-.835-.284-.993-.716l-3.72-9.46c-.118-.331.139-.614.48-.464l19.474 10.306c-.149.147-.453.337-.72.334z"/></g></svg></g><text x="40" y="75" font-size="12" fill="#fff4ff" font-weight="bold" text-anchor="middle">Streamlit</text></svg>

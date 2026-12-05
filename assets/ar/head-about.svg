@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" font-family="'Segoe UI','Helvetica Neue',Tahoma,'Noto Sans Arabic','DejaVu Sans',Arial,sans-serif"><style>
+.tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.fl{animation:fl 3.4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sw{animation:sw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sw{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.pu{animation:pu 2.4s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
+.gl{animation:gl 3.2s ease-in-out infinite}
+@keyframes gl{0%,100%{opacity:.35}50%{opacity:.8}}
+.hb{animation:hb 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(1)}}
+.da{animation:da 1.6s linear infinite}
+@keyframes da{to{stroke-dashoffset:-24}}
+.kb{animation:kb 11s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cs{animation:cs 5s linear infinite}
+@keyframes cs{to{transform:translateY(-112px)}}
+.cs2{animation:cs2 6s linear infinite}
+@keyframes cs2{to{transform:translateY(-54px)}}
+.eq{animation:eq 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.st{animation:st 2.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(4px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-8px)}}
+.rot{animation:rot 12s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.dr{animation:dr 7s ease-in-out infinite}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+</style><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231952"/><stop offset="1" stop-color="#2d2063"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeefb"/><stop offset="1" stop-color="#e9c8f6"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde6ee"/><stop offset="1" stop-color="#f6cff3"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2470"/><stop offset="1" stop-color="#1b1448"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b0"/><stop offset="1" stop-color="#f0b86e"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#b99ae0" stroke-opacity=".10"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".16"/></pattern></defs><rect width="900" height="66" fill="#231952"/><path d="M24 6L876 6L876 13L883 13L883 20L890 20L890 46L883 46L883 53L876 53L876 60L24 60L24 53L17 53L17 46L10 46L10 20L17 20L17 13L24 13Z" fill="url(#navy)" stroke="#ff8fd8" stroke-width="3" stroke-linejoin="miter" shape-rendering="crispEdges"/><path d="M26 12L874 12L874 17L879 17L879 22L884 22L884 44L879 44L879 49L874 49L874 54L26 54L26 49L21 49L21 44L16 44L16 22L21 22L21 17L26 17Z" fill="none" stroke="#ff8fd8" stroke-width="1.5" stroke-linejoin="miter" shape-rendering="crispEdges" opacity=".4"/><path d="M834 14L868 14L868 18L872 18L872 22L876 22L876 44L872 44L872 48L868 48L868 52L834 52L834 48L830 48L830 44L826 44L826 22L830 22L830 18L834 18Z" fill="#ff8fd8" stroke="#3a2a78" stroke-width="2.5" stroke-linejoin="miter" shape-rendering="crispEdges"/><text x="851" y="40" font-size="20" fill="#2e2150" font-weight="bold" text-anchor="middle" direction="rtl">01</text><svg x="784" y="17" width="28" height="28" viewBox="0 0 24 24"><g fill="#ff8fd8"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"/></g></svg><text x="774" y="41" font-size="24" fill="#fff4ff" font-weight="bold" direction="rtl">نبذة</text><path class="tw" style="animation-delay:2.66s" d="M711.5 28L713.3 32.2L717.5 34L713.3 35.8L711.5 40L709.7 35.8L705.5 34L709.7 32.2Z" fill="#f3c6f1"/><text x="695.5" y="39" font-size="15" fill="#d9c2f3" direction="rtl">تعريف مختصر</text><circle class="tw" style="animation-delay:0.71s;animation-duration:3.1s" cx="734" cy="44" r="1.2" fill="#f3d9ff"/><circle class="tw" style="animation-delay:1.82s;animation-duration:3.8s" cx="760" cy="30" r="1.6" fill="#f3d9ff"/><circle class="tw" style="animation-delay:0.58s;animation-duration:3.4s" cx="778" cy="49" r="2.4" fill="#f3d9ff"/><circle class="tw" style="animation-delay:1.19s;animation-duration:3.7s" cx="699" cy="23" r="2.4" fill="#f3d9ff"/><circle class="tw" style="animation-delay:2.22s;animation-duration:3.3s" cx="656" cy="24" r="1.2" fill="#f3d9ff"/><circle class="tw" style="animation-delay:0.90s;animation-duration:2.1s" cx="861" cy="31" r="2.4" fill="#f3d9ff"/></svg>

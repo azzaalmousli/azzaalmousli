@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" font-family="'Segoe UI','Helvetica Neue',Tahoma,'Noto Sans Arabic','DejaVu Sans',Arial,sans-serif"><style>
+.tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.fl{animation:fl 3.4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sw{animation:sw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sw{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.pu{animation:pu 2.4s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
+.gl{animation:gl 3.2s ease-in-out infinite}
+@keyframes gl{0%,100%{opacity:.35}50%{opacity:.8}}
+.hb{animation:hb 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(1)}}
+.da{animation:da 1.6s linear infinite}
+@keyframes da{to{stroke-dashoffset:-24}}
+.kb{animation:kb 11s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cs{animation:cs 5s linear infinite}
+@keyframes cs{to{transform:translateY(-112px)}}
+.cs2{animation:cs2 6s linear infinite}
+@keyframes cs2{to{transform:translateY(-54px)}}
+.eq{animation:eq 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.st{animation:st 2.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(4px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-8px)}}
+.rot{animation:rot 12s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.dr{animation:dr 7s ease-in-out infinite}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+</style><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231952"/><stop offset="1" stop-color="#2d2063"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeefb"/><stop offset="1" stop-color="#e9c8f6"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde6ee"/><stop offset="1" stop-color="#f6cff3"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2470"/><stop offset="1" stop-color="#1b1448"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b0"/><stop offset="1" stop-color="#f0b86e"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#b99ae0" stroke-opacity=".10"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".16"/></pattern></defs><rect width="900" height="76" fill="#231952"/><rect x="10" y="8" width="880" height="62" rx="0" fill="url(#cream)"/><path d="M26 6L874 6L874 14L882 14L882 22L890 22L890 56L882 56L882 64L874 64L874 72L26 72L26 64L18 64L18 56L10 56L10 22L18 22L18 14L26 14Z" fill="url(#cream)" stroke="#3a2a78" stroke-width="5" stroke-linejoin="miter" shape-rendering="crispEdges"/><path d="M31 17L869 17L869 22L874 22L874 27L879 27L879 51L874 51L874 56L869 56L869 61L31 61L31 56L26 56L26 51L21 51L21 27L26 27L26 22L31 22Z" fill="none" stroke="#8f67bf" stroke-width="2.5" stroke-linejoin="miter" shape-rendering="crispEdges"/><path d="M304.6 14L595.4 14L595.4 20L601.4 20L601.4 26L607.4 26L607.4 48L601.4 48L601.4 54L595.4 54L595.4 60L304.6 60L304.6 54L298.6 54L298.6 48L292.6 48L292.6 26L298.6 26L298.6 20L304.6 20Z" fill="url(#navy)" stroke="#ffb3e6" stroke-width="3" stroke-linejoin="miter" shape-rendering="crispEdges"/><svg x="310.6" y="22" width="30" height="30" viewBox="0 0 24 24"><g fill="#ffb3e6"><path d="M6 4h12v1h3v2h-3v2h3v2h-3v2h3v2h-3v2h3v2h-3v1H6v-1H3v-2h3v-2H3v-2h3v-2H3V9h3V7H3V5h3zm5 11v3h1v-3zm2 0v3h1v-3zm2 0v3h1v-3z"/></g></svg><text x="350.6" y="45" font-size="22" fill="#fff4ff" font-weight="bold">Beceri Envanteri</text><path class="tw" style="animation-delay:2.85s" d="M583.4 30L585.5 34.9L590.4 37L585.5 39.1L583.4 44L581.3 39.1L576.4 37L581.3 34.9Z" fill="#ffd98a"/><path class="tw" style="animation-delay:0.38s" d="M60 30L62.4 35.6L68 38L62.4 40.4L60 46L57.6 40.4L52 38L57.6 35.6Z" fill="#8f67bf"/><path class="tw" style="animation-delay:0.91s" d="M840 30L842.4 35.6L848 38L842.4 40.4L840 46L837.6 40.4L832 38L837.6 35.6Z" fill="#8f67bf"/><g shape-rendering="crispEdges" class="hb"><rect x="92" y="31" width="4" height="4" fill="#ff7ec8"/><rect x="100" y="31" width="4" height="4" fill="#ff7ec8"/><rect x="88" y="35" width="20" height="4" fill="#ff7ec8"/><rect x="88" y="39" width="20" height="4" fill="#ff7ec8"/><rect x="92" y="43" width="12" height="4" fill="#ff7ec8"/><rect x="96" y="47" width="4" height="4" fill="#ff7ec8"/></g><g shape-rendering="crispEdges" class="hb"><rect x="776" y="31" width="4" height="4" fill="#ff7ec8"/><rect x="784" y="31" width="4" height="4" fill="#ff7ec8"/><rect x="772" y="35" width="20" height="4" fill="#ff7ec8"/><rect x="772" y="39" width="20" height="4" fill="#ff7ec8"/><rect x="776" y="43" width="12" height="4" fill="#ff7ec8"/><rect x="780" y="47" width="4" height="4" fill="#ff7ec8"/></g><path d="M20 13L25 18L20 23L15 18Z" fill="#ffd98a" stroke="#3a2a78" stroke-width="1.5"/><path d="M880 13L885 18L880 23L875 18Z" fill="#ffd98a" stroke="#3a2a78" stroke-width="1.5"/><path d="M450 4L454 8L450 12L446 8Z" fill="#ff7ec8" stroke="#3a2a78" stroke-width="1.5"/></svg>
