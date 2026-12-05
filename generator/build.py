@@ -452,7 +452,7 @@ def _build_terminal(L):
     W, H = 900, 300
     CW = W
     P = "azza@profile:~$ "
-    size = 17
+    size = 15.5
     seq = [("cmd", "whoami"), ("out", SITE["name"]), ("cmd", "cat role.txt"), ("out", L["term_role"]), ("cmd", "ls interests/"), ("out", L["term_interests"]),
            ("cmd", "cat exploring.txt"), ("out", L["term_exploring"]), ("cursor", "")]
     DUR = 18
@@ -491,19 +491,21 @@ def _build_terminal(L):
     # typed lines
     defs = ""
     pw_ = tw(P, size, mono=True)
-    y = 84
+    y = 83
     for idx, ((kind, text), (a, b)) in enumerate(zip(seq, timing)):
         if kind == "cursor":
             body += (f'<g><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;{a:.4f};0.96;0.9601;1" calcMode="discrete" dur="{DUR}s" repeatCount="indefinite"/>'
                      f'<text x="58" y="{y}" font-size="{size}" fill="{ACC}" font-family="{MONO}">{esc(P)}</text>'
-                     f'<rect x="{58 + pw_:.1f}" y="{y - 16}" width="11" height="21" fill="{CT}"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect></g>')
+                     f'<rect x="{58 + pw_:.1f}" y="{y - 14}" width="9" height="18" fill="{CT}"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect></g>')
             continue
         is_cmd = kind == "cmd"
         has_ar = any('؀' <= ch <= 'ۿ' for ch in text)
         x0 = 58 + (pw_ if is_cmd else 0)
-        ssz = size if is_cmd else size - 1
+        ssz = size if is_cmd else size - 0.5
         mono = is_cmd or not has_ar
         w = tw(text, ssz, mono=True) if mono else tw(text, ssz) * 1.05
+        if has_ar and not is_cmd:            # Arabic output is right-aligned to the left pane (x=580), so it can never run past the left edge of the screen
+            w = min(w * 1.15 + 16, 522); x0 = 580 - w
         n = max(len(text), 1)
         kt, vw = [0.0], [0.0]
         if a > 0: kt.append(a); vw.append(0.0)
@@ -515,17 +517,17 @@ def _build_terminal(L):
         cid = f"t{idx}"
         anim = (f'<animate attributeName="x" values="{";".join(f1(xr - v) for v in vw)}" keyTimes="{kts}" calcMode="discrete" dur="{DUR}s" repeatCount="indefinite"/>' if has_ar else "")
         wanim = f'<animate attributeName="width" values="{";".join(f1(v) for v in vw)}" keyTimes="{kts}" calcMode="discrete" dur="{DUR}s" repeatCount="indefinite"/>'
-        defs += f'<clipPath id="{cid}"><rect x="{f1(x0)}" y="{y - 24}" width="{f1(w + 4)}" height="32">{wanim}{anim}</rect></clipPath>'
+        defs += f'<clipPath id="{cid}"><rect x="{f1(x0)}" y="{y - 19}" width="{f1(w + 4)}" height="26">{wanim}{anim}</rect></clipPath>'
         fam = f' font-family="{MONO}"' if mono else ""
         if is_cmd:
             body += (f'<g><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;{a:.4f};0.96;0.9601;1" calcMode="discrete" dur="{DUR}s" repeatCount="indefinite"/>'
                      f'<text x="58" y="{y}" font-size="{size}" fill="{ACC}" font-family="{MONO}">{esc(P)}</text></g>')
             body += f'<g clip-path="url(#{cid})"><text x="{f1(x0)}" y="{y}" font-size="{ssz}" fill="{CT}"{fam}>{esc(text)}</text></g>'
-            y += 21
+            y += 18.5
         else:
             d_ = ' direction="rtl"' if has_ar else ""
             body += f'<g clip-path="url(#{cid})"><text x="{f1(xr if has_ar else x0)}" y="{y}" font-size="{ssz}" fill="{LILAC2 if idx > 1 else "#f3c6f1"}" font-weight="bold"{d_}{fam}>{esc(text)}</text></g>'
-            y += 17
+            y += 18.5
     # CRT finish: scanlines, vignette, glare
     body += f'<rect x="34" y="26" width="832" height="212" rx="21" fill="url(#scan)"/><rect x="34" y="26" width="832" height="212" rx="21" fill="url(#vig)"/>'
     body += f'<path d="M52 40Q52 32 62 32H330Q250 40 190 70Q120 100 52 150Z" fill="#fff" opacity=".05"/>'
@@ -537,41 +539,7 @@ def _build_terminal(L):
     body += spark(26, 6, 6, GOLD, False) + spark(874, 6, 6, GOLD, False)
     defs += ('<linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a48ad8"/><stop offset=".6" stop-color="#7a58b5"/><stop offset="1" stop-color="#5a3f99"/></linearGradient>'
              '<radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>')
-    # Give the CRT more vertical room in the profile so it reads as a feature,
-    # while keeping its internal layout coordinates easy to maintain.
-    put("terminal.svg", svg(1080, 360, f'<g transform="scale(1.2)">{body}</g>', defs))
-
-
-def build_terminal_road(_L):
-    """A roomy animated road below the terminal, with a walking pixel-art student."""
-    W, H = 1200, 190
-    body = (f'<rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>'
-            f'<path d="M0 40H{W}M0 154H{W}" stroke="{LILAC}" stroke-width="4" opacity=".75"/>'
-            f'<path d="M0 49H{W}V145H0Z" fill="#21183f" stroke="{EDGE}" stroke-width="3"/>'
-            f'<path d="M0 57H{W}V137H0Z" fill="#171329"/>')
-    # Road markings slide continuously under the walker.
-    body += (f'<path d="M0 97H{W}" stroke="{GOLD}" stroke-width="5" stroke-dasharray="54 42" opacity=".95">'
-             '<animate attributeName="stroke-dashoffset" values="0;-192" dur="2.4s" repeatCount="indefinite"/></path>')
-    # A small pixel-styled student with animated legs and hair, drawn as vector art.
-    person = (
-        '<g transform="translate(0 0) scale(1)">'
-        '<ellipse cx="0" cy="0" rx="27" ry="6" fill="#080712" opacity=".5"/>'
-        '<g transform="translate(-9 -6)"><animateTransform attributeName="transform" type="translate" values="-9 -6;-9 -15;-9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-4 0L-8 22H4L2 0Z" fill="#f3c6f1"/></g>'
-        '<g transform="translate(9 -6)"><animateTransform attributeName="transform" type="translate" values="9 -6;9 1;9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-2 0L-4 22H8L4 0Z" fill="#b99ae0"/></g>'
-        '<rect x="-12" y="-58" width="24" height="43" rx="8" fill="#9b5bc1" stroke="#f3c6f1" stroke-width="2"/>'
-        '<path d="M-12-48L-24-31M12-48L22-33" stroke="#f4c9b5" stroke-width="7" stroke-linecap="round"/>'
-        '<path d="M-17-83Q-17-105 1-105Q19-104 18-82L14-63H-15Z" fill="#46234f" stroke="#b99ae0" stroke-width="3"/>'
-        '<ellipse cx="0" cy="-82" rx="14" ry="17" fill="#f4c9b5"/>'
-        '<path d="M-16-84Q-12-108 8-102L19-88L12-89L5-96L-2-88L-13-87Z" fill="#63305e"/>'
-        '<circle cx="-5" cy="-81" r="2" fill="#291c42"/><circle cx="6" cy="-81" r="2" fill="#291c42"/>'
-        '<path d="M-3-73Q1-70 5-73" fill="none" stroke="#b05e7d" stroke-width="2" stroke-linecap="round"/>'
-        '<rect x="-23" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/><rect x="18" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/>'
-        '</g>')
-    body += (f'<g transform="translate(-120 0)"><animateTransform attributeName="transform" type="translate" values="-120 0;1320 0" dur="18s" repeatCount="indefinite"/>'
-             f'<g transform="translate(0 133)">{person}</g></g>')
-    body += (f'<text x="36" y="31" font-size="14" font-weight="bold" fill="{LILAC2}" font-family="{MONO}">NEXT STOP: MORE CODE</text>'
-             f'<circle cx="1154" cy="24" r="5" fill="{HOT}"><animate attributeName="opacity" values="1;.35;1" dur="1.5s" repeatCount="indefinite"/></circle>')
-    put("terminal-road.svg", svg(W, H, body, bg=False))
+    put("terminal.svg", svg(W, H, body, defs))
 
 
 
@@ -620,17 +588,21 @@ def art_scene(pid, x, y, w=ART_W, h=ART_H, cid=None, lv=None):
             f'<rect width="{w}" height="{h}" rx="10" fill="none" stroke="{EDGE}" stroke-width="3"/></g>')
 
 
-# ------------------------------------------------------------------ language switcher (shared): three tiles filling one row
+# ------------------------------------------------------------------ language switcher (shared): three rounded lavender bubbles
+LANG_BTN = {"en": "ENGLISH", "ar": "العربية", "tr": "TÜRKÇE"}
+
+
 def build_switch_buttons():
+    """Generate matching rounded language bubbles; the selected language gets a soft lavender fill."""
+    global CW, RTL
+    CW, RTL = 140, False
     for code, L in LANGS.items():
         for on in (True, False):
-            fill = f'fill="{LILAC}" stroke="{ACC}"' if on else f'fill="url(#navy)" stroke="{LILAC}"'
-            col = NAVY if on else CT
             d = ' direction="rtl"' if L["rtl"] else ""
-            body = (f'<rect x="70" y="8" width="160" height="42" rx="21" {fill} stroke-width="3"/>'
-                    + (f'<rect class="pu" style="{dly()}" x="70" y="8" width="160" height="42" rx="21" fill="none" stroke="{ACC}" stroke-width="3"/>' if on else "")
-                    + f'<text x="150" y="35" text-anchor="middle" font-size="17" font-weight="bold" fill="{col}"{d}>{esc(L["switch_label"])}</text>')
-            put(f"lang-{code}-{'on' if on else 'off'}.svg", svg(300, 58, body), ASSETS)
+            fill, edge, ink = ("#b99ae0", "#ffb3e6", "#231952") if on else ("#231952", "#b99ae0", "#fff4ff")
+            body = f'<rect x="3" y="3" width="194" height="48" rx="24" fill="{fill}" stroke="{edge}" stroke-width="3"/>'
+            body += f'<text x="100" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="{ink}"{d}>{esc(LANG_BTN[code])}</text>'
+            put(f"lang-{code}-{'on' if on else 'off'}.svg", svg(200, 54, body, bg=False), ASSETS)
 
 
 # ------------------------------------------------------------------ hero: the coding-room GIF with the name written directly over the scene (no box)
@@ -736,11 +708,15 @@ def build_headers(L):
             body += spark(sx - 10, 34, 6, "#f3c6f1") + T(sx + 6, 39, sub, fit(sub, 15, avail - 16, False, 12), LILAC2)
         body += stars(rnd, 640, 14, 870, 50, 6)
         put(f"head-{key}.svg", svg(900, 66, body))
-    dv = ""
-    for k_, (cx_, ac_) in enumerate(zip((300, 360, 420, 480, 540, 600), SECTION_ACC.values())):
-        dv += diamond(cx_ + 0.0, 17, 5, ac_)
-    dv += f'<path d="M60 17H280M620 17H840" stroke="{LILAC}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 6"/>' + spark(46, 17, 5, "#f3c6f1") + spark(854, 17, 5, "#f3c6f1")
-    put("divider.svg", svg(900, 34, dv))
+    # section divider: generous 74 px band, twin lavender rails left and right of a stepped pixel crest holding the six section colours
+    dv = pxbox(372, 25, 156, 28, "url(#navy)", LILAC, 3, 5)
+    for k_, ac_ in enumerate(SECTION_ACC.values()):
+        dv += diamond(396 + k_ * 21.6, 39, 5, ac_)
+    for x1_, x2_ in ((46, 354), (546, 854)):
+        dv += (f'<path d="M{x1_} 33H{x2_}" stroke="{LILAC}" stroke-opacity=".85" stroke-width="3"/>'
+               f'<path d="M{x1_} 45H{x2_}" stroke="{LILAC}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 6"/>')
+    dv += spark(34, 39, 6, "#f3c6f1") + spark(866, 39, 6, "#f3c6f1") + diamond(358, 39, 3.5, "#f3c6f1") + diamond(542, 39, 3.5, "#f3c6f1")
+    put("divider.svg", svg(900, 74, dv))
 
 
 # ------------------------------------------------------------------ 01 about: two wide, short panels side by side
@@ -810,8 +786,10 @@ def build_about(L):
 
 
 # ------------------------------------------------------------------ 02 projects: two wide cards per row (fixed pixel width so they stack on narrow screens)
-CARD_W = 380          # Pair fits inside GitHub's ~815 px README content column.
-GUTTER_W = 16         # Small clear gap between the two cards.
+CARD_W = 392          # two cards + the 48 px gap = 832 px, the width GitHub's README column allows
+GUTTER_W = 48
+CARD_GAP_V = 24       # vertical gap between the card rows (flat background under each card)
+CARD_C = CARD_W + GUTTER_W // 2     # every card image is the same size: the card plus half of the 72 px gap on its inner side (flat background)
 CARD_H = [0]
 LCODE = [None]
 
@@ -828,11 +806,11 @@ def _tech_chips(p, iw, sz=11):
     return chips, cy_ + 21
 
 
-BTN_SZ = 11.5
+BTN_SZ = 10.5
 
 
 def _btn_w(L_):
-    return max(20 + 6 + tw(L["lbl"]["view_repo"], BTN_SZ, True) * 0.95 + 20 for L in LANGS.values())
+    return max(18 + 5 + tw(L["lbl"]["view_repo"], BTN_SZ, True) * 0.95 + 20 for L in LANGS.values())
 
 
 def _card_need(L, p, iw):
@@ -850,22 +828,23 @@ def build_cards(L):
     H = H0 + 6
     CARD_H[0] = H
     bw_ = _btn_w(L)
+    TS = min(fit(q["title"], 14.5, iw - 16 - bw_ - 10, True, 11) for q in PROJECTS)      # one title size for every card
     for p in PROJECTS:
         info = L["projects"][p["id"]]
         odd = int(p["n"]) % 2 == 1
-        CW = CARD_W + GUTTER_W if odd else CARD_W          # odd cards carry the 72 px gutter on their inner side (flat background), so no separate gutter images are needed
+        CW = CARD_W                                        # drawing coordinates of the card itself; the half-gap margin is added when the card is placed in its canvas
         body = ornate(M, 4, BW, H0 - 4, "cream" if int(p["n"]) % 2 else "pink", pulse=False)
         ix, iy = M + 10, 12
         ax = mir(ix, iw)
         body += art_scene(p["id"], ax, iy, iw, ART_H, f"sc{p['n']}", f"{L['lv']} {p['n']}")
         ry = iy + ART_H + 8                       # title row: title on one side, compact repository button on the other
-        body += T(ix + 8, ry + 20, p["title"], fit(p["title"], 14.5, iw - 16 - bw_ - 10, True, 11), INK, "bold")
+        body += T(ix + 8, ry + 20, p["title"], TS, INK, "bold")
         bx = ix + iw - 8 - bw_
         bt = L["lbl"]["view_repo"]
-        tot = 20 + 6 + tw(bt, BTN_SZ, True) * 0.95
+        tot = 18 + 5 + tw(bt, BTN_SZ, True) * 0.95
         bx0 = bx + (bw_ - tot) / 2
         body += (pxbox(bx, ry, bw_, 28, "url(#navy)", LILAC, 2.5, 5) + pxbox(bx, ry, bw_, 28, "none", ACC, 2.5, 5, f' class="pu" style="{dly()}"')
-                 + icon("simple-github", f1(bx0), ry + 5, 18, CT) + T(bx0 + 26, ry + 19, bt, BTN_SZ, CT, "bold"))
+                 + icon("simple-github", f1(bx0), ry + 6, 16, CT) + T(bx0 + 23, ry + 19, bt, BTN_SZ, CT, "bold"))
         y = ry + 28 + 4 + 4
         for ln in wrap(info["desc"], 12.5, iw - 16):
             y += 16; body += T(ix + 8, y, ln, 12.5, SUB)
@@ -873,7 +852,8 @@ def build_cards(L):
         ty0 = y + 8
         for cx_, cy_, w, t in chips:
             body += rect(ix + 8 + cx_, ty0 + cy_, w, 20, 7, PURPLE, "#6d4aa0", 1.5) + T(ix + 8 + cx_ + w / 2, ty0 + cy_ + 14.5, t, 11, CT, "bold", "middle")
-        put(f"card-{p['n']}.svg", svg(CW, H, body))
+        shift = GUTTER_W // 2 if (odd == RTL) else 0       # the card sits on the outer side of its canvas, the gap margin on the inner side
+        put(f"card-{p['n']}.svg", svg(CARD_C, H + CARD_GAP_V, f'<g transform="translate({shift} 0)">{body}</g>'))
 
 
 
@@ -881,10 +861,15 @@ def build_cards(L):
 # ONE Byte walks a single route through the Featured Projects: along the corridor above row 2, down the gutter between the two
 # columns of row 2, along the corridor below row 2, and back. The route crosses three separate images (corridor, gutter,
 # corridor); every one of them carries the same animation (same sampled timeline), each showing only its own part.
-BYTE_H = 84
+BYTE_H = 104                   # noticeably bigger than before, yet fully inside the road
+ROAD_FORMAT = "gif"             # "gif" (default, animates everywhere on GitHub; made by make_road_gif.py from road.svg) or "svg" (smoother, SMIL)
+ROAD_H = 162                    # height of the road image (label band + kerb lines + asphalt)
+ROAD_TOP, ROAD_BOT = 36, ROAD_H - 10     # asphalt from y=36 to y=152
+ROAD_BY = ROAD_TOP + (ROAD_BOT - ROAD_TOP - BYTE_H) / 2     # Byte centred vertically on the asphalt
+LEG_LIFT = 9
 BYTE_TXT = {"en": ("Hi!", "Coding...", "Exploring!"), "tr": ("Merhaba!", "Kodluyorum...", "Keşfediyorum!"), "ar": ("مرحبًا!", "أبرمج...", "أستكشف!")}
 CORR_H = 112                    # height of each walking corridor
-SPEED = 38.0                    # px per second: slow and relaxed
+SPEED = 46.0                    # px per second: slow and relaxed
 DT = 0.1                        # sampling step of the animation (linear interpolation between samples)
 STRIDE = 1.5                    # seconds per full step cycle (left leg + right leg)
 _byte_cache = []
@@ -935,15 +920,13 @@ def _smooth(u):
     return u * u * (3 - 2 * u)
 
 
-def byte_timeline(rtl, W, CH):
-    """The whole route sampled every DT seconds. Returns dict of lists plus T, geometry. All x are LTR top-left coordinates mirrored when rtl."""
+def byte_timeline(rtl, W, CH=0):
+    """Byte's walk along the road, sampled every DT seconds: left end, middle, right end and back, with pauses. x are LTR top-left coordinates (mirrored for rtl later)."""
     _, bw = byte_def()
-    G = CORR_H
-    x0, gx, x1 = 22.0, W / 2 - bw / 2, W - 22.0 - bw
-    y1, y2 = 14.0, G + CH + 14.0
-    A, B, C, D = (x0, y1), (gx, y1), (gx, y2), (x1, y2)
-    plan = [("p", 3.4, A, 0), ("m", A, B), ("p", 2.6, B, 1), ("m", B, C), ("p", 2.6, C, 2), ("m", C, D), ("p", 3.4, D, 3),
-            ("m", D, C), ("p", 2.6, C, 4), ("m", C, B), ("p", 2.6, B, 5), ("m", B, A)]
+    x0, gx, x1 = 24.0, W / 2 - bw / 2, W - 24.0 - bw
+    y1 = ROAD_BY
+    A, B, D = (x0, y1), (gx, y1), (x1, y1)
+    plan = [("p", 3.4, A, 0), ("m", A, B), ("p", 2.8, B, 1), ("m", B, D), ("p", 3.4, D, 2), ("m", D, B), ("p", 2.8, B, 3), ("m", B, A)]
     segs, t = [], 0.0
     for e in plan:
         if e[0] == "p": segs.append(dict(k="p", t0=t, t1=t + e[1], a=e[2], b=e[2], tag=e[3])); t += e[1]
@@ -953,45 +936,31 @@ def byte_timeline(rtl, W, CH):
     T = math.ceil(t / DT) * DT + DT
     segs[-1]["t1"] = T      # the last move absorbs the rounding
     n = int(round(T / DT))
-    xs, ys, bob, ll, rr, flip, mvg = [], [], [], [], [], [], []
+    xs, ys, bob, ll, rr, flip = [], [], [], [], [], []
     last_flip = 0
     for k in range(n + 1):
         tt = k * DT
         sg = next((s_ for s_ in segs if s_["t0"] <= tt <= s_["t1"] + 1e-9), segs[-1])
         if sg["k"] == "m":
-            dur = sg["t1"] - sg["t0"]; u = (tt - sg["t0"]) / dur
-            ramp = min(0.9 / dur, 0.5)
-            e = _smooth(min(u / ramp, 1)) if u < ramp else (_smooth(min((1 - u) / ramp, 1)) if u > 1 - ramp else 1)
-            # trapezoid-like easing: position = integral of the eased speed, normalised
-            pos = u if True else e
-            # smooth position with soft start / stop
-            pos = _smooth(u) * 0.35 + u * 0.65
+            u = (tt - sg["t0"]) / (sg["t1"] - sg["t0"])
+            pos = _smooth(u) * 0.35 + u * 0.65               # soft start / stop
             x = sg["a"][0] + (sg["b"][0] - sg["a"][0]) * pos
-            y = sg["a"][1] + (sg["b"][1] - sg["a"][1]) * pos
+            y = sg["a"][1]
             amp = min(1, (tt - sg["t0"]) / 0.7, (sg["t1"] - tt) / 0.7)
             ph = 2 * math.pi * (tt - sg["t0"]) / STRIDE
-            lift = lambda v: max(0.0, v)
-            ll.append(-9 * amp * lift(math.sin(ph))); rr.append(-9 * amp * lift(-math.sin(ph))); bob.append(-2.2 * amp * abs(math.sin(ph)))
-            if sg["a"][0] != sg["b"][0]: last_flip = 0 if sg["b"][0] > sg["a"][0] else 1
-            mvg.append(1)
+            ll.append(-LEG_LIFT * amp * max(0.0, math.sin(ph))); rr.append(-LEG_LIFT * amp * max(0.0, -math.sin(ph))); bob.append(-2.6 * amp * abs(math.sin(ph)))
+            last_flip = 0 if sg["b"][0] > sg["a"][0] else 1
         else:
-            x, y = sg["a"]; ll.append(0); rr.append(0); bob.append(0.8 * math.sin(2 * math.pi * tt / 3.0) * 0 if False else 0)
-            mvg.append(0)
-        # facing: during a pause face the direction of the next move
-        if sg["k"] == "p":
-            nxt = segs[(segs.index(sg) + 1) % len(segs)]
-            if nxt["a"][0] != nxt["b"][0]: last_flip = 0 if nxt["b"][0] > nxt["a"][0] else 1
+            x, y = sg["a"]; ll.append(0); rr.append(0); bob.append(0)
+            nxt = segs[(segs.index(sg) + 1) % len(segs)]       # during a pause face the direction of the next move
+            last_flip = 0 if nxt["b"][0] > nxt["a"][0] else 1
         xs.append(x); ys.append(y); flip.append(last_flip)
-    # bubble windows (start offset inside the segment, duration, content, side decided from x)
-    def seg_by_tag(tag): return next(s_ for s_ in segs if s_["tag"] == tag)
+    tag = lambda g: next(s_ for s_ in segs if s_["tag"] == g)["t0"]
     moves = [s_ for s_ in segs if s_["k"] == "m"]
-    txt = BYTE_TXT
-    ev = [(seg_by_tag(0)["t0"] + .6, 2.4, ("t", 0)), (moves[0]["t0"] + (moves[0]["t1"] - moves[0]["t0"]) * .45, 3.0, ("s",)),
-          (seg_by_tag(1)["t0"] + .4, 1.9, ("d",)), (seg_by_tag(2)["t0"] + .4, 2.2, ("t", 1)),
-          (moves[2]["t0"] + (moves[2]["t1"] - moves[2]["t0"]) * .5, 3.0, ("h",)), (seg_by_tag(3)["t0"] + .5, 2.4, ("t", 2)),
-          (moves[3]["t0"] + (moves[3]["t1"] - moves[3]["t0"]) * .45, 3.0, ("s",)), (seg_by_tag(4)["t0"] + .4, 2.0, ("h",)),
-          (seg_by_tag(5)["t0"] + .4, 2.2, ("t", 1)), (moves[5]["t0"] + (moves[5]["t1"] - moves[5]["t0"]) * .5, 2.8, ("d",))]
-    return dict(T=T, n=n, xs=xs, ys=ys, bob=bob, ll=ll, rr=rr, flip=flip, ev=ev, geom=(x0, gx, x1, y1, y2, G, CH, W, bw))
+    mid = lambda m, f=.5: m["t0"] + (m["t1"] - m["t0"]) * f
+    ev = [(tag(0) + .6, 2.4, ("t", 0)), (mid(moves[0], .45), 3.0, ("s",)), (tag(1) + .4, 2.2, ("t", 1)), (mid(moves[1]), 3.0, ("h",)),
+          (tag(2) + .5, 2.4, ("t", 2)), (mid(moves[2], .45), 3.0, ("s",)), (tag(3) + .4, 2.0, ("d",)), (mid(moves[3]), 2.8, ("h",))]
+    return dict(T=T, n=n, xs=xs, ys=ys, bob=bob, ll=ll, rr=rr, flip=flip, ev=ev, geom=(x0, gx, x1, y1, y1, 0, 0, W, bw))
 
 
 def _kt(n): return ";".join(f"{k / n:.5f}".rstrip("0").rstrip(".") if 0 < k < n else str(k // n) for k in range(n + 1))
@@ -1058,28 +1027,33 @@ def byte_layer(tl, rtl, offx, offy, code):
     return f'<g><animateTransform attributeName="transform" type="translate" values="{pos}" keyTimes="{kt}" {dur}/>{shadow}{bobg}{bub}</g>'
 
 
-def build_byte(L, code):
-    """Corridor above row 2, the gutter between the two columns of row 2, the corridor below row 2, and the blank gutters of rows 1 and 3."""
+ROAD_TXT = {"en": "NEXT STOP: MORE CODE", "tr": "SIRADAKİ DURAK: DAHA ÇOK KOD", "ar": "المحطة التالية: المزيد من الكود"}
+
+
+def _road(code, label, walker):
+    """A street 832 x ROAD_H like the reference: lavender kerb lines, dark asphalt, dashed yellow centre line, a signpost label and a pink dot. Byte (if any) walks on it."""
     global CW
-    BD, bw = byte_def()
-    rtl = L["rtl"]
-    W, G, CH = 2 * CARD_W + GUTTER_W, CORR_H, CARD_H[0]
-    tl = byte_timeline(rtl, W, CH)
-    x0, gx, x1, y1, y2, _, _, _, _ = tl["geom"]
-    gx_screen = lambda x: (W - x - bw) if rtl else x
-    cxg = W / 2                                       # centre of the gutter
-    left_end, right_end = (x0, x1)
-    def trail(y, xa, xb):
-        a_, b_ = sorted((gx_screen(xa) + bw / 2, gx_screen(xb) + bw / 2))
-        return (f'<path d="M{f1(a_)} {y}H{f1(b_)}" stroke="{LILAC}" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="square"/>'
-                + diamond(a_, y, 4, "#f3c6f1") + diamond(b_, y, 4, "#f3c6f1"))
-    feet = y1 + BYTE_H + 4
-    # corridor 1: Byte walks from the left end to the gutter
-    body = trail(feet, x0, gx) + byte_layer(tl, rtl, 0, 0, code)
-    put("byte-path-1.svg", svg(W, G, body, BD))
-    # corridor 2: from the gutter to the right end
-    body = trail((y2 - (G + CH)) + BYTE_H + 4, gx, x1) + byte_layer(tl, rtl, 0, G + CH, code)
-    put("byte-path-2.svg", svg(W, G, body, BD))
+    W = 2 * CARD_W + GUTTER_W
+    CW = W
+    top, bot = ROAD_TOP, ROAD_BOT
+    b = (f'<rect y="{top - 4}" width="{W}" height="2" fill="#937abc"/><rect y="{top - 2}" width="{W}" height="2" fill="#5b4987"/>'
+         f'<rect y="{top}" width="{W}" height="{bot - top}" fill="#171329"/>'
+         f'<rect y="{top}" width="{W}" height="6" fill="#1d1737"/><rect y="{bot - 8}" width="{W}" height="4" fill="#21183f"/><rect y="{bot - 4}" width="{W}" height="4" fill="#2f225e"/>'
+         f'<rect y="{bot + 3}" width="{W}" height="2" fill="#5b4987"/><rect y="{bot + 5}" width="{W}" height="2" fill="#937abc"/>')
+    cy = (top + bot) / 2
+    b += "".join(f'<rect x="{f1(mir(5 + 67 * k, 38))}" y="{f1(cy - 2)}" width="38" height="4" fill="#f3cf85"/>' for k in range(13))
+    b += T(21, 22, label, 10.5, "#f4d7f5", "bold", extra=(' letter-spacing="1"' if not RTL else ""), family=MONO)
+    b += f'<circle cx="{f1(mir(802))}" cy="19" r="4.2" fill="#e070b7"/>'
+    defs_ = ""
+    if walker:
+        defs_, _ = byte_def()
+        b += byte_layer(byte_timeline(RTL, W), RTL, 0, 0, code)
+    return svg(W, ROAD_H, b, defs_)
+
+
+def build_byte(L, code):
+    """The one road (after the terminal). The road is stationary; only Byte moves."""
+    put("road.svg", _road(code, ROAD_TXT[code], True))
 
 
 # ------------------------------------------------------------------ 03 skills: one inventory made of clickable tiles (9 x 3)
@@ -1293,8 +1267,9 @@ def build_panels(code):
         build_title(L)
     else:
         build_hero(L)
-    for fn in (build_terminal, build_terminal_road, build_nav, build_cta, build_headers, build_about, build_cards, build_skills, build_exploring, build_activity, build_contact):
+    for fn in (build_terminal, build_headers, build_about, build_cards, build_skills, build_exploring, build_activity, build_contact):
         fn(L)
+    build_byte(L, code)
 
 
 # ------------------------------------------------------------------ READMEs (images only: all visible text lives inside designed panels)
@@ -1310,13 +1285,15 @@ def build_readme(code):
         return f'<a href="{href}">{t}</a>' if href else t
 
     def anchor(i): return f'<a id="{i}" name="{i}"></a>'
-    # Blank lines terminate GitHub's raw-HTML blocks. The two explicit breaks
-    # add visible breathing room between image-only sections and card rows.
-    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div><br/><br/>"
-    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div><br/><br/>"
+    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div>"
+    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div>"
 
     out = ['<a id="top" name="top"></a>']
-    out.append(row(*[f'<a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="33.3%" align="top" alt="{LANGS[c]["switch_label"]}"/></a>' for c in LANGS]))
+    language_cells = "".join(
+        f'<td width="33.33%" align="center"><a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="66%" alt="{LANG_BTN[c]}"/></a></td>'
+        for c in ("en", "tr", "ar")
+    )
+    out.append(f'<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr>{language_cells}</tr></table>')
     if HERO["mode"] == "banner":
         out.append('<div align="center"><img src="assets/hero-top.svg" width="600" alt=""/></div>')
         out.append(f'<div align="center"><img src="assets/azza-coding-room.gif" width="600" alt="{L["alt_hero"]}"/></div>')
@@ -1324,23 +1301,22 @@ def build_readme(code):
         out.append(row(img(f"{p}title.svg", f'{SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
     else:
         out.append(row(img(f"{p}hero.svg", f'{L["alt_hero"]} {SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
+    div = lambda: out.append(row(img(f"{p}divider.svg", "")))
+    div()
     out.append(row(img(f"{p}terminal.svg", L["alt_term"])))
-    out.append(row(img(f"{p}terminal-road.svg", "Animated road under the terminal: a pixel-art student walks along the road.")))
-    out.append(row(*[img(f"{p}cta-{k}.svg", L["cta"][k], "33.3%", h) for k, h in (("projects", "#projects"), ("github", gh), ("contact", "#contact"))]))
-    out.append(row(*[img(f"{p}nav-{k}.svg", L["nav"][k], f"{pc}%", h) for (k, _, h), pc in zip(NAV, nav_pcts())]))
+    out.append(row(img(f"{p}road.{'gif' if ROAD_FORMAT == 'gif' else 'svg'}", "Byte, the pixel robot mascot, walking slowly along a road")))
+    div()
 
     def head(key): return row(anchor(key) + img(f"{p}head-{key}.svg", " — ".join(L["head"][key])))
 
     out.append(head("about"))
     sheet_alt = ". ".join(f"{a}: {b}" for a, b in L["sheet"])
     out.append(center(img(f"{p}about-sheet.svg", f'{L["sheet_tab"]}. {SITE["name"]}. {sheet_alt}', PWID), img(f"{p}about-me.svg", f'{L["about_tab"]}. {" ".join(L["about"])} {", ".join(L["traits"])}.', PWID)))
-    out.append(row(img(f"{p}divider.svg", "")))
+    div()
     out.append(head("projects"))
-    cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', CARD_W + (GUTTER_W if int(pr["n"]) % 2 else 0), f'{gh}/{pr["repo"]}') for pr in PROJECTS]
-    out.append(center(cards[0], cards[1]))
-    out.append(center(cards[2], cards[3]))
-    out.append(center(cards[4], cards[5]))
-    out.append(row(img(f"{p}divider.svg", "")))
+    cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', CARD_C, f'{gh}/{pr["repo"]}') for pr in PROJECTS]
+    for i in (0, 2, 4): out.append(center(cards[i], cards[i + 1]))
+    div()
     out.append(head("skills"))
     items = skill_items()
     out.append(row(img(f"{p}skills-top.svg", L["inventory_title"])))
@@ -1381,6 +1357,7 @@ def build_readme(code):
     out.append(row(*[img(f"{p}btn-{n}.svg", f"{n} {lab}", f"{pc}%", href) for (n, lab, _, _, href), pc in zip(contact_items(L), contact_pcts())]))
     out.append(row(img(f"{p}footer.svg", f'{L["thanks"]} {L["footer"]}')))
     with open(os.path.join(ROOT, L["file"]), "w", encoding="utf-8") as f:
+        # Blank lines make GitHub close each HTML block before rendering the next panel.
         f.write("\n\n".join(out) + "\n")
 
 
