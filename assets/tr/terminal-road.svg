@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" font-family="'Segoe UI','Helvetica Neue',Tahoma,'Noto Sans Arabic','DejaVu Sans',Arial,sans-serif"><style>
+.tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.fl{animation:fl 3.4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sw{animation:sw 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sw{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.pu{animation:pu 2.4s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
+.gl{animation:gl 3.2s ease-in-out infinite}
+@keyframes gl{0%,100%{opacity:.35}50%{opacity:.8}}
+.hb{animation:hb 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(1)}}
+.da{animation:da 1.6s linear infinite}
+@keyframes da{to{stroke-dashoffset:-24}}
+.kb{animation:kb 11s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cs{animation:cs 5s linear infinite}
+@keyframes cs{to{transform:translateY(-112px)}}
+.cs2{animation:cs2 6s linear infinite}
+@keyframes cs2{to{transform:translateY(-54px)}}
+.eq{animation:eq 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.st{animation:st 2.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(4px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-8px)}}
+.rot{animation:rot 12s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.dr{animation:dr 7s ease-in-out infinite}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+</style><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231952"/><stop offset="1" stop-color="#2d2063"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeefb"/><stop offset="1" stop-color="#e9c8f6"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde6ee"/><stop offset="1" stop-color="#f6cff3"/></linearGradient><linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2470"/><stop offset="1" stop-color="#1b1448"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b0"/><stop offset="1" stop-color="#f0b86e"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#b99ae0" stroke-opacity=".10"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".16"/></pattern></defs><rect x="0" y="0" width="1200" height="190" fill="#231952"/><path d="M0 40H1200M0 154H1200" stroke="#b99ae0" stroke-width="4" opacity=".75"/><path d="M0 49H1200V145H0Z" fill="#21183f" stroke="#3a2a78" stroke-width="3"/><path d="M0 57H1200V137H0Z" fill="#171329"/><path d="M0 97H1200" stroke="#ffd98a" stroke-width="5" stroke-dasharray="54 42" opacity=".95"><animate attributeName="stroke-dashoffset" values="0;-192" dur="2.4s" repeatCount="indefinite"/></path><g transform="translate(-120 0)"><animateTransform attributeName="transform" type="translate" values="-120 0;1320 0" dur="18s" repeatCount="indefinite"/><g transform="translate(0 133)"><g transform="translate(0 0) scale(1)"><ellipse cx="0" cy="0" rx="27" ry="6" fill="#080712" opacity=".5"/><g transform="translate(-9 -6)"><animateTransform attributeName="transform" type="translate" values="-9 -6;-9 -15;-9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-4 0L-8 22H4L2 0Z" fill="#f3c6f1"/></g><g transform="translate(9 -6)"><animateTransform attributeName="transform" type="translate" values="9 -6;9 1;9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-2 0L-4 22H8L4 0Z" fill="#b99ae0"/></g><rect x="-12" y="-58" width="24" height="43" rx="8" fill="#9b5bc1" stroke="#f3c6f1" stroke-width="2"/><path d="M-12-48L-24-31M12-48L22-33" stroke="#f4c9b5" stroke-width="7" stroke-linecap="round"/><path d="M-17-83Q-17-105 1-105Q19-104 18-82L14-63H-15Z" fill="#46234f" stroke="#b99ae0" stroke-width="3"/><ellipse cx="0" cy="-82" rx="14" ry="17" fill="#f4c9b5"/><path d="M-16-84Q-12-108 8-102L19-88L12-89L5-96L-2-88L-13-87Z" fill="#63305e"/><circle cx="-5" cy="-81" r="2" fill="#291c42"/><circle cx="6" cy="-81" r="2" fill="#291c42"/><path d="M-3-73Q1-70 5-73" fill="none" stroke="#b05e7d" stroke-width="2" stroke-linecap="round"/><rect x="-23" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/><rect x="18" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/></g></g></g><text x="36" y="31" font-size="14" font-weight="bold" fill="#d9c2f3" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace">NEXT STOP: MORE CODE</text><circle cx="1154" cy="24" r="5" fill="#ff7ec8"><animate attributeName="opacity" values="1;.35;1" dur="1.5s" repeatCount="indefinite"/></circle></svg>

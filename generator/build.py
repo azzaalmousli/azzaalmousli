@@ -537,7 +537,41 @@ def _build_terminal(L):
     body += spark(26, 6, 6, GOLD, False) + spark(874, 6, 6, GOLD, False)
     defs += ('<linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a48ad8"/><stop offset=".6" stop-color="#7a58b5"/><stop offset="1" stop-color="#5a3f99"/></linearGradient>'
              '<radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>')
-    put("terminal.svg", svg(W, H, body, defs))
+    # Give the CRT more vertical room in the profile so it reads as a feature,
+    # while keeping its internal layout coordinates easy to maintain.
+    put("terminal.svg", svg(1080, 360, f'<g transform="scale(1.2)">{body}</g>', defs))
+
+
+def build_terminal_road(_L):
+    """A roomy animated road below the terminal, with a walking pixel-art student."""
+    W, H = 1200, 190
+    body = (f'<rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>'
+            f'<path d="M0 40H{W}M0 154H{W}" stroke="{LILAC}" stroke-width="4" opacity=".75"/>'
+            f'<path d="M0 49H{W}V145H0Z" fill="#21183f" stroke="{EDGE}" stroke-width="3"/>'
+            f'<path d="M0 57H{W}V137H0Z" fill="#171329"/>')
+    # Road markings slide continuously under the walker.
+    body += (f'<path d="M0 97H{W}" stroke="{GOLD}" stroke-width="5" stroke-dasharray="54 42" opacity=".95">'
+             '<animate attributeName="stroke-dashoffset" values="0;-192" dur="2.4s" repeatCount="indefinite"/></path>')
+    # A small pixel-styled student with animated legs and hair, drawn as vector art.
+    person = (
+        '<g transform="translate(0 0) scale(1)">'
+        '<ellipse cx="0" cy="0" rx="27" ry="6" fill="#080712" opacity=".5"/>'
+        '<g transform="translate(-9 -6)"><animateTransform attributeName="transform" type="translate" values="-9 -6;-9 -15;-9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-4 0L-8 22H4L2 0Z" fill="#f3c6f1"/></g>'
+        '<g transform="translate(9 -6)"><animateTransform attributeName="transform" type="translate" values="9 -6;9 1;9 -6" dur=".55s" repeatCount="indefinite"/><path d="M-2 0L-4 22H8L4 0Z" fill="#b99ae0"/></g>'
+        '<rect x="-12" y="-58" width="24" height="43" rx="8" fill="#9b5bc1" stroke="#f3c6f1" stroke-width="2"/>'
+        '<path d="M-12-48L-24-31M12-48L22-33" stroke="#f4c9b5" stroke-width="7" stroke-linecap="round"/>'
+        '<path d="M-17-83Q-17-105 1-105Q19-104 18-82L14-63H-15Z" fill="#46234f" stroke="#b99ae0" stroke-width="3"/>'
+        '<ellipse cx="0" cy="-82" rx="14" ry="17" fill="#f4c9b5"/>'
+        '<path d="M-16-84Q-12-108 8-102L19-88L12-89L5-96L-2-88L-13-87Z" fill="#63305e"/>'
+        '<circle cx="-5" cy="-81" r="2" fill="#291c42"/><circle cx="6" cy="-81" r="2" fill="#291c42"/>'
+        '<path d="M-3-73Q1-70 5-73" fill="none" stroke="#b05e7d" stroke-width="2" stroke-linecap="round"/>'
+        '<rect x="-23" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/><rect x="18" y="-98" width="5" height="22" rx="2" fill="#d9c2f3"/>'
+        '</g>')
+    body += (f'<g transform="translate(-120 0)"><animateTransform attributeName="transform" type="translate" values="-120 0;1320 0" dur="18s" repeatCount="indefinite"/>'
+             f'<g transform="translate(0 133)">{person}</g></g>')
+    body += (f'<text x="36" y="31" font-size="14" font-weight="bold" fill="{LILAC2}" font-family="{MONO}">NEXT STOP: MORE CODE</text>'
+             f'<circle cx="1154" cy="24" r="5" fill="{HOT}"><animate attributeName="opacity" values="1;.35;1" dur="1.5s" repeatCount="indefinite"/></circle>')
+    put("terminal-road.svg", svg(W, H, body, bg=False))
 
 
 
@@ -1267,9 +1301,8 @@ def build_panels(code):
         build_title(L)
     else:
         build_hero(L)
-    for fn in (build_terminal, build_nav, build_cta, build_headers, build_about, build_cards, build_skills, build_exploring, build_activity, build_contact):
+    for fn in (build_terminal, build_terminal_road, build_nav, build_cta, build_headers, build_about, build_cards, build_skills, build_exploring, build_activity, build_contact):
         fn(L)
-    build_byte(L, code)
 
 
 # ------------------------------------------------------------------ READMEs (images only: all visible text lives inside designed panels)
@@ -1285,8 +1318,8 @@ def build_readme(code):
         return f'<a href="{href}">{t}</a>' if href else t
 
     def anchor(i): return f'<a id="{i}" name="{i}"></a>'
-    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div>"
-    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div>"
+    def row(*cells): return f'<div{rd}>' + "".join(cells) + "</div><br/>"
+    def center(*cells): return f'<div align="center"{rd}>' + "".join(cells) + "</div><br/>"
 
     out = ['<a id="top" name="top"></a>']
     out.append(row(*[f'<a href="{LANGS[c]["file"]}"><img src="assets/lang-{c}-{"on" if c == code else "off"}.svg" width="33.3%" align="top" alt="{LANGS[c]["switch_label"]}"/></a>' for c in LANGS]))
@@ -1298,6 +1331,7 @@ def build_readme(code):
     else:
         out.append(row(img(f"{p}hero.svg", f'{L["alt_hero"]} {SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
     out.append(row(img(f"{p}terminal.svg", L["alt_term"])))
+    out.append(row(img(f"{p}terminal-road.svg", "Animated road under the terminal: a pixel-art student walks along the road.")))
     out.append(row(*[img(f"{p}cta-{k}.svg", L["cta"][k], "33.3%", h) for k, h in (("projects", "#projects"), ("github", gh), ("contact", "#contact"))]))
     out.append(row(*[img(f"{p}nav-{k}.svg", L["nav"][k], f"{pc}%", h) for (k, _, h), pc in zip(NAV, nav_pcts())]))
 
@@ -1310,9 +1344,7 @@ def build_readme(code):
     out.append(head("projects"))
     cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', CARD_W + (GUTTER_W if int(pr["n"]) % 2 else 0), f'{gh}/{pr["repo"]}') for pr in PROJECTS]
     out.append(center(cards[0], cards[1]))
-    out.append(center(img(f"{p}byte-path-1.svg", "Byte, the pixel robot mascot, walking slowly through the project gallery", 2 * CARD_W + GUTTER_W)))
     out.append(center(cards[2], cards[3]))
-    out.append(center(img(f"{p}byte-path-2.svg", "", 2 * CARD_W + GUTTER_W)))
     out.append(center(cards[4], cards[5]))
     out.append(row(img(f"{p}divider.svg", "")))
     out.append(head("skills"))
