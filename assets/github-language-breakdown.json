@@ -1,10 +1,10 @@
 {
   "account": "Azzaalmousli",
-  "generated_at_utc": "2026-12-06T12:53:52+00:00",
+  "generated_at_utc": "2026-12-06T12:59:05+00:00",
   "method": {
     "repositories": "All public repositories owned by the account, across every API page; forks excluded.",
     "source_unit": "Nonblank physical source lines. Blank-only lines are ignored; comments remain source lines.",
-    "notebooks": "Only code-cell source is counted; kernel language determines the language where recognized.",
+    "notebooks": "Only nonblank code-cell source lines are counted; notebooks remain a separate Jupyter Notebook category. Kernel language is recorded for transparency, not merged into the matching language total.",
     "excluded_path_segments": [
       ".git",
       ".venv",
@@ -119,7 +119,7 @@
       "name": "azzaalmousli",
       "full_name": "azzaalmousli/azzaalmousli",
       "default_branch": "main",
-      "tree_sha": "aae285ddb766d883f28fa8c379ebf5ad8c47ef8a",
+      "tree_sha": "ac3c81e1603b2ccaa155b83d694e63a88cb59597",
       "fork": false,
       "private": false
     },
@@ -189,10 +189,11 @@
     }
   ],
   "source_line_totals": {
-    "Python": 4717,
+    "Python": 4078,
     "XML": 1843,
     "JavaScript": 1350,
     "CSS": 897,
+    "Jupyter Notebook": 894,
     "Java": 874,
     "SQL": 757,
     "HTML": 371,
@@ -201,18 +202,19 @@
     "Batchfile": 4
   },
   "source_line_percentages": {
-    "Python": 43.4666,
-    "XML": 16.983,
-    "JavaScript": 12.4401,
-    "CSS": 8.2658,
-    "Java": 8.0538,
-    "SQL": 6.9757,
-    "HTML": 3.4187,
-    "Dockerfile": 0.1843,
-    "TypeScript": 0.1751,
-    "Batchfile": 0.0369
+    "Python": 36.7156,
+    "XML": 16.5931,
+    "JavaScript": 12.1545,
+    "CSS": 8.076,
+    "Jupyter Notebook": 8.049,
+    "Java": 7.8689,
+    "SQL": 6.8155,
+    "HTML": 3.3402,
+    "Dockerfile": 0.1801,
+    "TypeScript": 0.1711,
+    "Batchfile": 0.036
   },
-  "total_source_lines": 10852,
+  "total_source_lines": 11107,
   "counted_files": [
     {
       "repository": "aerosmart-airline-reservation",
@@ -559,10 +561,10 @@
     {
       "repository": "azzaalmousli",
       "path": "generator/activity.py",
-      "sha": "1efa3645ce4399f766356926d53dc606470f2d09",
+      "sha": "c5251ad1ade8b59db8c26607edafc95515507335",
       "language": "Python",
-      "source_lines": 123,
-      "size_bytes": 7347,
+      "source_lines": 378,
+      "size_bytes": 21288,
       "notebook": false
     },
     {
@@ -614,7 +616,8 @@
       "repository": "fashion-mnist-cnn",
       "path": "notebooks/CNN_Image_Classification.ipynb",
       "sha": "9eb67eaf308f0c31c8db7261a8b2584f09a25198",
-      "language": "Python",
+      "language": "Jupyter Notebook",
+      "kernel_language": "Python",
       "source_lines": 161,
       "size_bytes": 251302,
       "code_cells": 23,
@@ -894,7 +897,8 @@
       "repository": "movie-recommendation-ml",
       "path": "notebooks/eda-and-preprocessing.ipynb",
       "sha": "b88083cb67225845c019aa3fe0f6bdfcb7521839",
-      "language": "Python",
+      "language": "Jupyter Notebook",
+      "kernel_language": "Python",
       "source_lines": 197,
       "size_bytes": 554722,
       "code_cells": 27,
@@ -904,7 +908,8 @@
       "repository": "movie-recommendation-ml",
       "path": "notebooks/global-model.ipynb",
       "sha": "5749ebf548ee1550478dc613429ad95de776d97d",
-      "language": "Python",
+      "language": "Jupyter Notebook",
+      "kernel_language": "Python",
       "source_lines": 536,
       "size_bytes": 1146350,
       "code_cells": 42,
@@ -1158,7 +1163,7 @@
   "notebook_code_cells": 92,
   "notebook_code_lines": 894,
   "skipped_tree_entries_by_reason": {
-    "unsupported/non-source file type": 295,
+    "unsupported/non-source file type": 296,
     "excluded directory": 32,
     "generated/dependency/lock file pattern": 1
   },

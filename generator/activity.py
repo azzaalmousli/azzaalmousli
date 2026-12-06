@@ -2,8 +2,8 @@
 """Build the GitHub profile activity cards and auditable source-language report.
 
 Language percentages are based on nonblank source lines from eligible files in
-all public, non-fork repositories owned by USER. Jupyter notebooks contribute
-only nonblank source lines from code cells, classified by their kernel language.
+all public, non-fork repositories owned by USER. Jupyter notebooks remain a
+separate category and contribute only nonblank source lines from code cells.
 See LANGUAGE_COUNTING_RULES below for the reproducible file filters.
 """
 from collections import Counter
@@ -34,7 +34,7 @@ REPORT_PATH = OUT / "github-language-breakdown.json"
 LANGUAGE_COUNTING_RULES = {
     "repositories": "All public repositories owned by the account, across every API page; forks excluded.",
     "source_unit": "Nonblank physical source lines. Blank-only lines are ignored; comments remain source lines.",
-    "notebooks": "Only code-cell source is counted; kernel language determines the language where recognized.",
+    "notebooks": "Only nonblank code-cell source lines are counted; notebooks remain a separate Jupyter Notebook category. Kernel language is recorded for transparency, not merged into the matching language total.",
     "excluded_path_segments": [
         ".git", ".venv", "venv", "env", "__pycache__", ".pytest_cache", ".mypy_cache",
         ".ruff_cache", ".gradle", "node_modules", "bower_components", "vendor", "vendors",
@@ -70,7 +70,7 @@ LANGUAGE_ALIASES = {
     "sh": "Shell", "powershell": "PowerShell", "c#": "C#", "csharp": "C#",
     "c++": "C++", "cpp": "C++", "c": "C", "go": "Go", "r": "R", "ruby": "Ruby",
     "rust": "Rust", "kotlin": "Kotlin", "scala": "Scala", "julia": "Julia",
-    "swift": "Swift", "php": "PHP", "jupyter notebook": "Jupyter Notebook code",
+    "swift": "Swift", "php": "PHP", "jupyter notebook": "Jupyter Notebook",
 }
 LANG_COLORS = {
     "Python": "#4b8bbe", "Java": "#e8963a", "JavaScript": "#f1e05a", "TypeScript": "#3b8eea",
@@ -155,12 +155,24 @@ def render_stats(repos, followers, forks, owned):
 
 
 def display_distribution(counts, rows=5):
-    """Return at most five rows with an explicit Other bucket; shares sum to 1."""
+    """Return up to five rows, keeping Jupyter visible and aggregating the rest."""
     total = sum(counts.values())
     if total <= 0:
         return []
     ranked = counts.most_common()
-    if len(ranked) > rows:
+    if len(ranked) > rows and "Jupyter Notebook" in counts and rows >= 2:
+        pinned = "Jupyter Notebook"
+        visible = []
+        for name, amount in ranked:
+            if name == pinned:
+                continue
+            if len(visible) == rows - 2:
+                break
+            visible.append((name, amount))
+        shown = {name for name, _ in visible} | {pinned}
+        visible.append((pinned, counts[pinned]))
+        visible.append(("Other", sum(amount for name, amount in ranked if name not in shown)))
+    elif len(ranked) > rows:
         visible = ranked[:rows - 1]
         visible.append(("Other", sum(amount for _, amount in ranked[rows - 1:])))
     else:
@@ -229,11 +241,11 @@ def is_excluded_path(path):
     return None
 
 
-def notebook_language(notebook):
+def notebook_kernel_language(notebook):
     metadata = notebook.get("metadata", {})
     kernel = metadata.get("kernelspec", {}).get("language")
     language = kernel or metadata.get("language_info", {}).get("name")
-    return LANGUAGE_ALIASES.get(str(language or "").strip().casefold(), "Jupyter Notebook code")
+    return LANGUAGE_ALIASES.get(str(language or "").strip().casefold(), "Other")
 
 
 def nonblank_lines(source):
@@ -289,12 +301,13 @@ def count_file(target):
     source = raw_text(target["url"])
     if target["language"] == "Notebook":
         notebook = json.loads(source)
-        language = notebook_language(notebook)
+        kernel_language = notebook_kernel_language(notebook)
         cells = [c for c in notebook.get("cells", []) if c.get("cell_type") == "code"]
         lines = sum(nonblank_lines(c.get("source", "")) for c in cells)
         return {
             "repository": target["repository"], "path": target["path"], "sha": target["sha"],
-            "language": language, "source_lines": lines, "size_bytes": target["size_bytes"],
+            "language": "Jupyter Notebook", "kernel_language": kernel_language,
+            "source_lines": lines, "size_bytes": target["size_bytes"],
             "code_cells": sum(1 for c in cells if nonblank_lines(c.get("source", ""))),
             "notebook": True,
         }
