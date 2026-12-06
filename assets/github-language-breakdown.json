@@ -1,6 +1,6 @@
 {
   "account": "Azzaalmousli",
-  "generated_at_utc": "2026-12-06T12:59:05+00:00",
+  "generated_at_utc": "2026-12-06T13:00:57+00:00",
   "method": {
     "repositories": "All public repositories owned by the account, across every API page; forks excluded.",
     "source_unit": "Nonblank physical source lines. Blank-only lines are ignored; comments remain source lines.",
@@ -119,7 +119,7 @@
       "name": "azzaalmousli",
       "full_name": "azzaalmousli/azzaalmousli",
       "default_branch": "main",
-      "tree_sha": "ac3c81e1603b2ccaa155b83d694e63a88cb59597",
+      "tree_sha": "b188b647c283d5192479a16c415ec119367fc9a4",
       "fork": false,
       "private": false
     },
@@ -189,7 +189,7 @@
     }
   ],
   "source_line_totals": {
-    "Python": 4078,
+    "Python": 4091,
     "XML": 1843,
     "JavaScript": 1350,
     "CSS": 897,
@@ -202,19 +202,19 @@
     "Batchfile": 4
   },
   "source_line_percentages": {
-    "Python": 36.7156,
-    "XML": 16.5931,
-    "JavaScript": 12.1545,
-    "CSS": 8.076,
-    "Jupyter Notebook": 8.049,
-    "Java": 7.8689,
-    "SQL": 6.8155,
-    "HTML": 3.3402,
-    "Dockerfile": 0.1801,
-    "TypeScript": 0.1711,
+    "Python": 36.7896,
+    "XML": 16.5737,
+    "JavaScript": 12.1403,
+    "CSS": 8.0665,
+    "Jupyter Notebook": 8.0396,
+    "Java": 7.8597,
+    "SQL": 6.8076,
+    "HTML": 3.3363,
+    "Dockerfile": 0.1799,
+    "TypeScript": 0.1709,
     "Batchfile": 0.036
   },
-  "total_source_lines": 11107,
+  "total_source_lines": 11120,
   "counted_files": [
     {
       "repository": "aerosmart-airline-reservation",
@@ -561,10 +561,10 @@
     {
       "repository": "azzaalmousli",
       "path": "generator/activity.py",
-      "sha": "c5251ad1ade8b59db8c26607edafc95515507335",
+      "sha": "4e167f4a9a87120155b4569580a209da92f4b484",
       "language": "Python",
-      "source_lines": 378,
-      "size_bytes": 21288,
+      "source_lines": 391,
+      "size_bytes": 21977,
       "notebook": false
     },
     {
