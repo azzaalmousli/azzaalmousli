@@ -3,33 +3,31 @@
 <div align="center"><a href="README.md"><img src="assets/lang-en-on.svg" width="18%" alt="ENGLISH"/></a>&emsp;&emsp;&emsp;<a href="README.tr.md"><img src="assets/lang-tr-off.svg" width="18%" alt="TÜRKÇE"/></a>&emsp;&emsp;&emsp;<a href="README.ar.md"><img src="assets/lang-ar-off.svg" width="18%" alt="العربية"/></a></div>
 <div><img src="assets/hero.svg" width="100%" align="top" alt="Animated pixel-art room: Azza coding on her laptop at night with headphones on, a white cat beside her, blinking and typing. Azza Almousli. Software Engineering Student. SWE + MIS  |  AI &amp; Machine Learning. Better code. Brighter future."/></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><img src="assets/terminal.svg" width="100%" align="top" alt="Terminal intro: whoami prints Azza Almousli, role is Software Engineering Student, SWE plus MIS, interests are AI, machine learning and software development."/></div>
 
 <div><img src="assets/road.gif" width="100%" align="top" alt="Byte, the pixel robot mascot, walking slowly along a road"/></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="about" name="about"></a><img src="assets/head-about.svg" width="100%" align="top" alt="About — A short introduction"/></div>
 
 <div align="center"><img src="assets/about-sheet.svg" width="416" align="top" alt="Character Sheet. Azza Almousli. University: İstinye University. Major: Software Engineering + MIS. Graduation: Expected 2027. Experience: Web programming internship, Technia Systems İç ve Dış Ticaret. Focus: AI, ML and software development. Location: Istanbul, Türkiye. Languages: Arabic, English, Turkish"/><img src="assets/about-me.svg" width="416" align="top" alt="About Me. My projects so far include a full-stack airline booking system, a movie recommender, an image classifier and a CI/CD pipeline. I'm especially drawn to machine learning and AI. Developer, Problem Solver, Lifelong Learner, Dreamer."/></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="projects" name="projects"></a><img src="assets/head-projects.svg" width="100%" align="top" alt="Featured Projects — Six projects, from machine learning to full-stack"/></div>
 
 <div align="center"><a href="https://github.com/Azzaalmousli/aerosmart-airline-reservation"><img src="assets/card-01.svg" width="402" align="top" alt="Lv. 01 · AeroSmart: Airline booking system: search, book, cancel and pay for flights, plus an AI assistant that interprets user intent. React front end, Flask REST API, MySQL with stored procedures. React · Vite · JavaScript · Python · Flask · MySQL · REST · Swagger."/></a><a href="https://github.com/Azzaalmousli/movie-recommendation-ml"><img src="assets/card-02.svg" width="402" align="top" alt="Lv. 02 · Movie Recommendation: Movie recommender built by a team of three for a Machine Learning course. Compares six models with TF-IDF features and leave-one-out validation; Top-N results in a Streamlit app. Python · Scikit-learn · Pandas · NumPy · Streamlit · Jupyter."/></a></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
 
 <div align="center"><a href="https://github.com/Azzaalmousli/mlops-cicd-pipeline"><img src="assets/card-03.svg" width="402" align="top" alt="Lv. 03 · MLOps CI/CD Pipeline: FastAPI service behind a full CI pipeline: every push runs Pytest, Flake8 and a Docker build, then smoke-tests /predict. The API is a deterministic demo, not a trained model. Python · FastAPI · Uvicorn · Pytest · Flake8 · Docker · GitHub Actions."/></a><a href="https://github.com/Azzaalmousli/fashion-mnist-cnn"><img src="assets/card-04.svg" width="402" align="top" alt="Lv. 04 · Fashion-MNIST CNN: Compares a simple CNN (about 225K parameters) with a VGG-like CNN (about 871K) on Fashion-MNIST: 90.32% vs 91.61% test accuracy, with confusion matrices and training curves. Python · TensorFlow · Keras · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter."/></a></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
 
 <div align="center"><a href="https://github.com/Azzaalmousli/hotel-reservation-system"><img src="assets/card-05.svg" width="402" align="top" alt="Lv. 05 · Hotel Reservation System: Hotel reservation system with guest and admin roles: guests search rooms by date and book, admins manage bookings. A MySQL schema with constraints and triggers prevents overlaps. Python · Flask · MySQL · Jinja2 · HTML · CSS."/></a><a href="https://github.com/Azzaalmousli/java-network-chat-room"><img src="assets/card-06.svg" width="402" align="top" alt="Lv. 06 · Java Network Chat Room: Concurrent multi-client TCP chat with Swing client and server interfaces. A producer-consumer design with worker threads handles login, real-time broadcast and active-user tracking. Java · TCP Sockets · Multithreading · Swing · NetBeans."/></a></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="skills" name="skills"></a><img src="assets/head-skills.svg" width="100%" align="top" alt="Skills — Only what my projects use"/></div>
 
@@ -43,13 +41,13 @@
 
 <div><img src="assets/skills-bottom.svg" width="100%" align="top" alt=""/></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="exploring" name="exploring"></a><img src="assets/head-exploring.svg" width="100%" align="top" alt="Currently Exploring — What I'm learning right now"/></div>
 
 <div><img src="assets/exploring.svg" width="100%" align="top" alt="Quest Board: Machine Learning (Building with it in projects); MLOps (CI/CD, Docker and testing); Full-Stack Development (React, Flask and MySQL); Natural Language Processing (Exploring); Large Language Models (Exploring); Generative AI (Exploring); Computer Vision (Exploring). Learning in progress. Not claiming expertise."/></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="activity" name="activity"></a><img src="assets/head-activity.svg" width="100%" align="top" alt="GitHub Activity — Contributions, stats and languages"/></div>
 
@@ -67,7 +65,7 @@
 
 <div><a href="https://github.com/Azzaalmousli"><img src="assets/act-more.svg" width="100%" align="top" alt="See everything on my GitHub profile"/></a></div>
 
-<div><img src="assets/divider.svg" width="100%" align="top" alt=""/></div>
+<div><img src="assets/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div><a id="contact" name="contact"></a><img src="assets/head-contact.svg" width="100%" align="top" alt="Let's Connect — Collaboration, opportunities or a tech chat"/></div>
 
