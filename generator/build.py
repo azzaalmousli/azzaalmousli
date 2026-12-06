@@ -1306,7 +1306,7 @@ def build_readme(code):
         out.append(row(img(f"{p}title.svg", f'{SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
     else:
         out.append(row(img(f"{p}hero.svg", f'{L["alt_hero"]} {SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
-    div = lambda: out.append(row(img(f"{p}divider.svg", "") + "<br/>"))
+    div = lambda: out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/>"))
     div()
     out.append(row(img(f"{p}terminal.svg", L["alt_term"])))
     out.append(row(img(f"{p}road.{'gif' if ROAD_FORMAT == 'gif' else 'svg'}", "Byte, the pixel robot mascot, walking slowly along a road")))
