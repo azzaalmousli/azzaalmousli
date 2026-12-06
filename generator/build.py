@@ -1238,6 +1238,8 @@ def contact_pcts():
 def build_contact(L):
     global CW
     for (name_, label, ic, colr, _), TWd in zip(contact_items(L), contact_widths()):
+        if name_ == "top":
+            TWd = 192  # wider viewBox keeps this tile the same height as its neighbors
         CW = TWd
         s = fit(label, 14, TWd - 70 - 14, True, 10)
         body = (pxbox(8, 6, TWd - 16, 58, "url(#navy)", LILAC, 3, 6) + pxbox(8, 6, TWd - 16, 58, "none", ACC, 2.5, 6, f' class="pu" style="{dly()}"')
@@ -1245,7 +1247,7 @@ def build_contact(L):
         if ic: body += icon(ic, f1(38 - 11), 24, 22, "#fff")
         else: body += f'<path d="M{f1(mir(38))} 43V29M{f1(mir(31))} 35L{f1(mir(38))} 28L{f1(mir(45))} 35" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
         body += T(66, 40, label, s, CT, "bold")
-        put(f"btn-{name_}.svg", svg(round(TWd), 70, body))
+        put(f"btn-{name_}.svg", svg(round(TWd), 70, body, bg=name_ != "top"))
     CW = 900
     fa = art(ART["footer"], 3)
     H = 66
@@ -1306,7 +1308,7 @@ def build_readme(code):
         out.append(row(img(f"{p}title.svg", f'{SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
     else:
         out.append(row(img(f"{p}hero.svg", f'{L["alt_hero"]} {SITE["name"]}. {L["tagline"]}. {L["subline"]}. {L["motto"]}')))
-    div = lambda: out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/>"))
+    div = lambda: out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/><br/>"))
     div()
     out.append(row(img(f"{p}terminal.svg", L["alt_term"])))
     out.append(row(img(f"{p}road.{'gif' if ROAD_FORMAT == 'gif' else 'svg'}", "Byte, the pixel robot mascot, walking slowly along a road")))
@@ -1335,11 +1337,11 @@ def build_readme(code):
                 cells.append(img(f"{p}skill-{i:02d}.svg", L["skill_labels"].get(nm, nm), "11.1%", skill_url(items[i][3])))
         out.append(row(*cells))
     out.append(row(img(f"{p}skills-bottom.svg", "")))
-    out.append(row(img(f"{p}divider.svg", "")))
+    out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/><br/>"))
     out.append(head("exploring"))
     ex_alt = "; ".join(f"{n} ({s})" for n, s in (L["exploring"][k] for k in EXPLORING))
     out.append(row(img(f"{p}exploring.svg", f'{L["board_title"]}: {ex_alt}. {L["exploring_note"]}')))
-    out.append(row(img(f"{p}divider.svg", "")))
+    out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/><br/>"))
     A, AL, AC = ACTIVITY, L["activity"], L["act"]
     out.append(head("activity"))
     if A["snake"]:
@@ -1358,7 +1360,7 @@ def build_readme(code):
         out.append(row(img(f"{p}act-graph.svg", AC["graph"])))
         out.append(f'<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username={u}&bg_color={col["bg"]}&color={col["title"]}&line={col["line"]}&point={col["point"]}&area=true&area_color={col["line"]}&hide_border=true" width="100%" alt="{AL["graph_alt"]}"/></div>')
     out.append(row(img(f"{p}act-more.svg", AC["more"], "100%", gh)))
-    out.append(row(img(f"{p}divider.svg", "")))
+    out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/><br/>"))
     out.append(head("contact"))
     out.append(row(*[img(f"{p}btn-{n}.svg", f"{n} {lab}", f"{pc}%", href) for (n, lab, _, _, href), pc in zip(contact_items(L), contact_pcts())]))
     out.append(row(img(f"{p}footer.svg", f'{L["thanks"]} {L["footer"]}')))
