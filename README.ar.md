@@ -3,19 +3,19 @@
 <div align="center"><a href="README.md"><img src="assets/lang-en-off.svg" width="18%" alt="ENGLISH"/></a>&emsp;&emsp;&emsp;<a href="README.tr.md"><img src="assets/lang-tr-off.svg" width="18%" alt="TÜRKÇE"/></a>&emsp;&emsp;&emsp;<a href="README.ar.md"><img src="assets/lang-ar-on.svg" width="18%" alt="العربية"/></a></div>
 <div dir="rtl"><img src="assets/ar/hero.svg" width="100%" align="top" alt="غرفة بكسل متحركة: Azza تبرمج على اللابتوب ليلًا مع سماعات، وقطة بيضاء بجانبها، ترفّ بعينيها وتكتب. Azza Almousli. طالبة هندسة برمجيات. هندسة البرمجيات + نظم المعلومات  |  الذكاء الاصطناعي وتعلّم الآلة. كود أفضل. مستقبل أكثر إشراقًا."/></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><img src="assets/ar/terminal.svg" width="100%" align="top" alt="مقدمة على شكل طرفية: الأمر whoami يطبع Azza Almousli، الدور طالبة هندسة برمجيات، SWE زائد MIS، والاهتمامات الذكاء الاصطناعي وتعلّم الآلة وتطوير البرمجيات."/></div>
 
 <div dir="rtl"><img src="assets/ar/road.gif" width="100%" align="top" alt="Byte, the pixel robot mascot, walking slowly along a road"/></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="about" name="about"></a><img src="assets/ar/head-about.svg" width="100%" align="top" alt="نبذة — تعريف مختصر"/></div>
 
 <div align="center" dir="rtl"><img src="assets/ar/about-sheet.svg" width="416" align="top" alt="بطاقة الشخصية. Azza Almousli. الجامعة: جامعة إستينيا. التخصص: هندسة البرمجيات + MIS. التخرج: المتوقع: 2027. الخبرة: تدريب في برمجة الويب لدى Technia Systems İç ve Dış Ticaret. الاهتمام: الذكاء الاصطناعي وتعلّم الآلة وتطوير البرمجيات. الموقع: إسطنبول، تركيا. اللغات: العربية، الإنجليزية، التركية"/><img src="assets/ar/about-me.svg" width="416" align="top" alt="نبذة عني. من مشاريعي حتى الآن: نظام متكامل لحجز الطيران، ونظام توصية للأفلام، ومصنِّف للصور، وخط CI/CD. يشدّني تعلّم الآلة والذكاء الاصطناعي أكثر من غيرهما. مطوّرة, تحلّ المشكلات, متعلّمة دائمة, حالمة."/></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="projects" name="projects"></a><img src="assets/ar/head-projects.svg" width="100%" align="top" alt="مشاريع مميزة — ست مشاريع بين تعلّم الآلة والتطوير المتكامل"/></div>
 
@@ -27,7 +27,7 @@
 
 <div align="center" dir="rtl"><a href="https://github.com/Azzaalmousli/hotel-reservation-system"><img src="assets/ar/card-05.svg" width="50%" align="top" alt="المستوى 05 · Hotel Reservation System: نظام حجز فندقي بصلاحيات للضيف وللمدير: يبحث الضيوف عن الغرف حسب التاريخ ويحجزونها، ويدير المديرون الحجوزات. تمنع قاعدة MySQL بقيودها ومحفّزاتها تداخل الحجوزات. Python · Flask · MySQL · Jinja2 · HTML · CSS."/></a><a href="https://github.com/Azzaalmousli/java-network-chat-room"><img src="assets/ar/card-06.svg" width="50%" align="top" alt="المستوى 06 · Java Network Chat Room: دردشة TCP متزامنة متعددة العملاء بواجهات Swing للعميل وللخادم. بنية المنتِج والمستهلِك وخيوط عاملة لتسجيل الدخول والبث الفوري وتتبّع المستخدمين النشطين. Java · TCP Sockets · Multithreading · Swing · NetBeans."/></a></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="skills" name="skills"></a><img src="assets/ar/head-skills.svg" width="100%" align="top" alt="المهارات — فقط ما تستخدمه مشاريعي"/></div>
 
@@ -41,13 +41,13 @@
 
 <div dir="rtl"><img src="assets/ar/skills-bottom.svg" width="100%" align="top" alt=""/></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="exploring" name="exploring"></a><img src="assets/ar/head-exploring.svg" width="100%" align="top" alt="أستكشف حاليًا — ما أتعلمه هذه الأيام"/></div>
 
 <div dir="rtl"><img src="assets/ar/exploring.svg" width="100%" align="top" alt="لوحة المهام: تعلّم الآلة (أستخدمه في مشاريعي); MLOps (CI/CD وDocker والاختبار); التطوير المتكامل (Full-Stack) (React وFlask وMySQL); معالجة اللغة الطبيعية (أستكشفها); النماذج اللغوية الكبيرة (أستكشفها); الذكاء الاصطناعي التوليدي (أستكشفه); الرؤية الحاسوبية (أستكشفها). ما زلت أتعلّم، ولا أدّعي الخبرة."/></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="activity" name="activity"></a><img src="assets/ar/head-activity.svg" width="100%" align="top" alt="نشاط GitHub — المساهمات والإحصاءات واللغات"/></div>
 
@@ -65,7 +65,7 @@
 
 <div dir="rtl"><a href="https://github.com/Azzaalmousli"><img src="assets/ar/act-more.svg" width="100%" align="top" alt="شاهد كل شيء على حسابي في GitHub"/></a></div>
 
-<div dir="rtl"><br/><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
+<div dir="rtl"><img src="assets/ar/divider.svg" width="100%" align="top" alt=""/><br/></div>
 
 <div dir="rtl"><a id="contact" name="contact"></a><img src="assets/ar/head-contact.svg" width="100%" align="top" alt="لنتواصل — للتعاون أو الفرص أو دردشة تقنية"/></div>
 
