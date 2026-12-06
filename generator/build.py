@@ -790,6 +790,7 @@ CARD_W = 392          # two cards with a narrow center gap, centered in GitHub's
 GUTTER_W = 20
 CARD_GAP_V = 24       # vertical gap between the card rows (flat background under each card)
 CARD_C = CARD_W + GUTTER_W // 2     # every card image is the same size: the card plus half of the 72 px gap on its inner side (flat background)
+PROJECT_CARD_DISPLAY_W = "50%"      # two cards span the full README content width
 CARD_H = [0]
 LCODE = [None]
 
@@ -1318,7 +1319,7 @@ def build_readme(code):
     out.append(center(img(f"{p}about-sheet.svg", f'{L["sheet_tab"]}. {SITE["name"]}. {sheet_alt}', PWID), img(f"{p}about-me.svg", f'{L["about_tab"]}. {" ".join(L["about"])} {", ".join(L["traits"])}.', PWID)))
     div()
     out.append(head("projects"))
-    cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', CARD_C, f'{gh}/{pr["repo"]}') for pr in PROJECTS]
+    cards = [img(f'{p}card-{pr["n"]}.svg', f'{L["lv"]} {pr["n"]} · {pr["title"]}: {L["projects"][pr["id"]]["desc"]} {pr["tech"]}.', PROJECT_CARD_DISPLAY_W, f'{gh}/{pr["repo"]}') for pr in PROJECTS]
     for i in (0, 2, 4):
         out.append(center(cards[i], cards[i + 1]))
     div()
