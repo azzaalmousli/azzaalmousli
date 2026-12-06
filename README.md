@@ -55,7 +55,7 @@
 
 <div><img src="assets/act-stats.svg" width="100%" align="top" alt="Stats &amp; Top Languages"/></div>
 
-<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="GitHub stats card for Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="Most used languages on GitHub for Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="GitHub stats card for Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="Code distribution across public repositories"/></div>
 
 <div><img src="assets/act-graph.svg" width="100%" align="top" alt="Contribution Graph"/></div>
 

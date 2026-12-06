@@ -55,7 +55,7 @@
 
 <div><img src="assets/tr/act-stats.svg" width="100%" align="top" alt="İstatistikler ve Diller"/></div>
 
-<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="Azzaalmousli için GitHub istatistik kartı"/><img src="assets/github-languages.svg" width="49.5%" alt="Azzaalmousli'nin GitHub'da en çok kullandığı diller"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="Azzaalmousli için GitHub istatistik kartı"/><img src="assets/github-languages.svg" width="49.5%" alt="Herkese açık depolardaki kod dağılımı"/></div>
 
 <div><img src="assets/tr/act-graph.svg" width="100%" align="top" alt="Katkı Grafiği"/></div>
 

@@ -55,7 +55,7 @@
 
 <div dir="rtl"><img src="assets/ar/act-stats.svg" width="100%" align="top" alt="الإحصاءات واللغات"/></div>
 
-<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="بطاقة إحصاءات GitHub للحساب Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="أكثر اللغات استخدامًا على GitHub للحساب Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="بطاقة إحصاءات GitHub للحساب Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="توزيع الشيفرات البرمجية في المستودعات العامة"/></div>
 
 <div dir="rtl"><img src="assets/ar/act-graph.svg" width="100%" align="top" alt="مخطط المساهمات"/></div>
 

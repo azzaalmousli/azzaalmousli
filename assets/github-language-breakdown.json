@@ -1,0 +1,1189 @@
+{
+  "account": "Azzaalmousli",
+  "generated_at_utc": "2026-12-06T12:53:52+00:00",
+  "method": {
+    "repositories": "All public repositories owned by the account, across every API page; forks excluded.",
+    "source_unit": "Nonblank physical source lines. Blank-only lines are ignored; comments remain source lines.",
+    "notebooks": "Only code-cell source is counted; kernel language determines the language where recognized.",
+    "excluded_path_segments": [
+      ".git",
+      ".venv",
+      "venv",
+      "env",
+      "__pycache__",
+      ".pytest_cache",
+      ".mypy_cache",
+      ".ruff_cache",
+      ".gradle",
+      "node_modules",
+      "bower_components",
+      "vendor",
+      "vendors",
+      "dependencies",
+      "dist",
+      "build",
+      "out",
+      "target",
+      "coverage",
+      "generated",
+      "backups",
+      "data",
+      "dataset",
+      "datasets",
+      "screenshots",
+      "images",
+      "img",
+      "uploads",
+      "media",
+      "checkpoints",
+      "logs",
+      "tmp",
+      "temp",
+      ".next",
+      ".nuxt"
+    ],
+    "excluded_file_patterns": [
+      "*.min.js",
+      "*.min.css",
+      "*.bundle.js",
+      "*.bundle.css",
+      "*.lock",
+      "package-lock.json",
+      "yarn.lock",
+      "pnpm-lock.yaml",
+      "poetry.lock",
+      "Pipfile.lock",
+      "*_pb2.py",
+      "*.generated.*",
+      "*.g.cs",
+      "*.designer.*",
+      "*.map"
+    ],
+    "supported_extensions": {
+      ".py": "Python",
+      ".pyw": "Python",
+      ".java": "Java",
+      ".js": "JavaScript",
+      ".jsx": "JavaScript",
+      ".mjs": "JavaScript",
+      ".cjs": "JavaScript",
+      ".ts": "TypeScript",
+      ".tsx": "TypeScript",
+      ".html": "HTML",
+      ".htm": "HTML",
+      ".css": "CSS",
+      ".scss": "CSS",
+      ".sql": "SQL",
+      ".sh": "Shell",
+      ".bash": "Shell",
+      ".ps1": "PowerShell",
+      ".bat": "Batchfile",
+      ".cmd": "Batchfile",
+      ".c": "C",
+      ".h": "C",
+      ".cc": "C++",
+      ".cpp": "C++",
+      ".cxx": "C++",
+      ".hpp": "C++",
+      ".cs": "C#",
+      ".go": "Go",
+      ".rs": "Rust",
+      ".rb": "Ruby",
+      ".php": "PHP",
+      ".swift": "Swift",
+      ".kt": "Kotlin",
+      ".kts": "Kotlin",
+      ".r": "R",
+      ".scala": "Scala",
+      ".lua": "Lua",
+      ".pl": "Perl",
+      ".ex": "Elixir",
+      ".exs": "Elixir",
+      ".dart": "Dart",
+      ".vue": "Vue",
+      ".svelte": "Svelte",
+      ".xml": "XML",
+      ".gradle": "Gradle"
+    }
+  },
+  "repositories": [
+    {
+      "name": "aerosmart-airline-reservation",
+      "full_name": "azzaalmousli/aerosmart-airline-reservation",
+      "default_branch": "master",
+      "tree_sha": "0775192cd5f396689a9130ce4f47f5095c9a1f9a",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "azzaalmousli",
+      "full_name": "azzaalmousli/azzaalmousli",
+      "default_branch": "main",
+      "tree_sha": "aae285ddb766d883f28fa8c379ebf5ad8c47ef8a",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "fashion-mnist-cnn",
+      "full_name": "azzaalmousli/fashion-mnist-cnn",
+      "default_branch": "main",
+      "tree_sha": "83f466eacf80bf51ac25c86e5df2b9d1ab0b453e",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "hotel-reservation-system",
+      "full_name": "azzaalmousli/hotel-reservation-system",
+      "default_branch": "main",
+      "tree_sha": "a705b3e7fdf7606ea5b6d78c0f8717690eee7417",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "java-network-chat-room",
+      "full_name": "azzaalmousli/java-network-chat-room",
+      "default_branch": "master",
+      "tree_sha": "ef674d00aeb0b42bf7f4d731288d27cff0bb8787",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "mlops-cicd-pipeline",
+      "full_name": "azzaalmousli/mlops-cicd-pipeline",
+      "default_branch": "main",
+      "tree_sha": "38d30660e9490de6643ea068eadb1f3c8fa547e8",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "movie-recommendation-ml",
+      "full_name": "azzaalmousli/movie-recommendation-ml",
+      "default_branch": "main",
+      "tree_sha": "f89cc05791bd4897e05213e392be1a22179844c3",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "pizzasuna",
+      "full_name": "azzaalmousli/pizzasuna",
+      "default_branch": "main",
+      "tree_sha": "ca0935b6b2c486057664a7672d9083707d7e4f9c",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "smart-chatbot",
+      "full_name": "azzaalmousli/smart-chatbot",
+      "default_branch": "main",
+      "tree_sha": "badd21eb1b506d2557d1df6be73a8c355e26dc37",
+      "fork": false,
+      "private": false
+    },
+    {
+      "name": "the-cozy-corner",
+      "full_name": "azzaalmousli/the-cozy-corner",
+      "default_branch": "main",
+      "tree_sha": "c941751d8694aba349f9e131c2f67ec067cd543e",
+      "fork": false,
+      "private": false
+    }
+  ],
+  "source_line_totals": {
+    "Python": 4717,
+    "XML": 1843,
+    "JavaScript": 1350,
+    "CSS": 897,
+    "Java": 874,
+    "SQL": 757,
+    "HTML": 371,
+    "Dockerfile": 20,
+    "TypeScript": 19,
+    "Batchfile": 4
+  },
+  "source_line_percentages": {
+    "Python": 43.4666,
+    "XML": 16.983,
+    "JavaScript": 12.4401,
+    "CSS": 8.2658,
+    "Java": 8.0538,
+    "SQL": 6.9757,
+    "HTML": 3.4187,
+    "Dockerfile": 0.1843,
+    "TypeScript": 0.1751,
+    "Batchfile": 0.0369
+  },
+  "total_source_lines": 10852,
+  "counted_files": [
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/ai_service.py",
+      "sha": "3f3450343e67797525245e4852fdf464917292f5",
+      "language": "Python",
+      "source_lines": 49,
+      "size_bytes": 2260,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/config.py",
+      "sha": "4b869c4458607b115a67f22fadd0b3b3a96ee033",
+      "language": "Python",
+      "source_lines": 19,
+      "size_bytes": 613,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/database.py",
+      "sha": "02c586709f2079374b35682ea525fe69df10ad14",
+      "language": "Python",
+      "source_lines": 31,
+      "size_bytes": 906,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/main.py",
+      "sha": "f8a8a5387048a320ef4835132c32a85447737d79",
+      "language": "Python",
+      "source_lines": 120,
+      "size_bytes": 4898,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/models.py",
+      "sha": "f9e49a39a0cfb02f3fdfc98387998e8a0cc4f073",
+      "language": "Python",
+      "source_lines": 104,
+      "size_bytes": 5975,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/routers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "language": "Python",
+      "source_lines": 0,
+      "size_bytes": 0,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/routers/ai.py",
+      "sha": "c59ac816202126c9c03c121c03aecf5a4f879d81",
+      "language": "Python",
+      "source_lines": 75,
+      "size_bytes": 3207,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/routers/auth.py",
+      "sha": "6720aa73eb59beeeca609e5dd5cf90edd0909867",
+      "language": "Python",
+      "source_lines": 113,
+      "size_bytes": 3782,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/routers/flights.py",
+      "sha": "7ec997e5e747914b8ba4dd1e343d331fc8010016",
+      "language": "Python",
+      "source_lines": 205,
+      "size_bytes": 7347,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/routers/reservations.py",
+      "sha": "0f4a539dc5bc84b8f213003638e950c5c5549efc",
+      "language": "Python",
+      "source_lines": 265,
+      "size_bytes": 10766,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/schemas.py",
+      "sha": "6a7625947fac60af1f8c3ad676589212e04ab68a",
+      "language": "Python",
+      "source_lines": 88,
+      "size_bytes": 3447,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "backend/services.py",
+      "sha": "a406340aa41bf3c16162fd0a3b65f60cc0dad1b7",
+      "language": "Python",
+      "source_lines": 39,
+      "size_bytes": 1368,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/functions.sql",
+      "sha": "6fd5d6ac219d2aabfd32400b503d5b0c159b883f",
+      "language": "SQL",
+      "source_lines": 36,
+      "size_bytes": 895,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/future_flights.sql",
+      "sha": "bb8fa47f7753855d962dfa6ef46c624d0feb0750",
+      "language": "SQL",
+      "source_lines": 18,
+      "size_bytes": 1531,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/procedures.sql",
+      "sha": "59f74053b67b7f42a849c3dd42ca61ea73184919",
+      "language": "SQL",
+      "source_lines": 49,
+      "size_bytes": 1615,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/tables.sql",
+      "sha": "0dc531fe6e1ae6dc2af54f45b27e7355a21ff63e",
+      "language": "SQL",
+      "source_lines": 89,
+      "size_bytes": 3210,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/transactions.sql",
+      "sha": "aab78420f9a9e6e10bb52f5aecddda365e48d56a",
+      "language": "SQL",
+      "source_lines": 40,
+      "size_bytes": 1620,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/triggers.sql",
+      "sha": "c214e7952d37a45195c18c6d3922329e3283bfaa",
+      "language": "SQL",
+      "source_lines": 43,
+      "size_bytes": 1183,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/values.sql",
+      "sha": "30328e2f0d7e5163bc6c43c30b8d7cce3f1bdc19",
+      "language": "SQL",
+      "source_lines": 120,
+      "size_bytes": 7026,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "database/views.sql",
+      "sha": "4862dfed1deea1ca675bfd14b70f3738cf9305b6",
+      "language": "SQL",
+      "source_lines": 53,
+      "size_bytes": 2074,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/index.html",
+      "sha": "b9f113021952ea06ead9d286656cd7d54de1f9b0",
+      "language": "HTML",
+      "source_lines": 15,
+      "size_bytes": 568,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/api/client.js",
+      "sha": "6255e2efb42d5171f37e693cd583ab3b4af9ba84",
+      "language": "JavaScript",
+      "source_lines": 31,
+      "size_bytes": 1428,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/App.jsx",
+      "sha": "c0d97711d4ff915b9df5aec3ee3becf761f72183",
+      "language": "JavaScript",
+      "source_lines": 24,
+      "size_bytes": 936,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/AIAssistant.jsx",
+      "sha": "e40750a7a1ee7ad3e3f52af40693ba5b00ead7c8",
+      "language": "JavaScript",
+      "source_lines": 62,
+      "size_bytes": 1888,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/FlightCard.jsx",
+      "sha": "d399391e0606b55e85121f5ef69696123be275a8",
+      "language": "JavaScript",
+      "source_lines": 63,
+      "size_bytes": 2214,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/Layout.jsx",
+      "sha": "266730567fa462ea729485cec64f230366e42d09",
+      "language": "JavaScript",
+      "source_lines": 12,
+      "size_bytes": 262,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/PaymentModal.jsx",
+      "sha": "9b322998567dee56a30a54168e22442ca9da264f",
+      "language": "JavaScript",
+      "source_lines": 124,
+      "size_bytes": 4113,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/Sidebar.jsx",
+      "sha": "5f5f6f08e55d5fc11c1fd97a512c9bdf3d3eddd8",
+      "language": "JavaScript",
+      "source_lines": 85,
+      "size_bytes": 2902,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/components/TicketCard.jsx",
+      "sha": "7c288f9c7a9238ca3e23debc0a9895e610cb5f62",
+      "language": "JavaScript",
+      "source_lines": 48,
+      "size_bytes": 1826,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/context/AuthContext.jsx",
+      "sha": "b26d54b1ad2d87e60cc8370bc34b9c4ee87b87bc",
+      "language": "JavaScript",
+      "source_lines": 25,
+      "size_bytes": 908,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/index.css",
+      "sha": "fa6b19716b125f85150b539e65557f5f04d5089c",
+      "language": "CSS",
+      "source_lines": 603,
+      "size_bytes": 16148,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/main.jsx",
+      "sha": "47742c1b1d9f51a2f7974d5d5b25e64c81c33afa",
+      "language": "JavaScript",
+      "source_lines": 9,
+      "size_bytes": 235,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/pages/ItineraryPage.jsx",
+      "sha": "09896fc7de17b35eda3d4f2db4910ca2e79af6cf",
+      "language": "JavaScript",
+      "source_lines": 110,
+      "size_bytes": 3965,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/pages/LoginPage.jsx",
+      "sha": "247f5bed58386ef39f750c10590276ded8deda47",
+      "language": "JavaScript",
+      "source_lines": 57,
+      "size_bytes": 1936,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/pages/RegisterPage.jsx",
+      "sha": "d7bd90a937af502581aa20bed0c482302961f4e0",
+      "language": "JavaScript",
+      "source_lines": 74,
+      "size_bytes": 2911,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/src/pages/SearchPage.jsx",
+      "sha": "b8819372b7c19f3bb44ef75e7196f7493c0c8093",
+      "language": "JavaScript",
+      "source_lines": 124,
+      "size_bytes": 4178,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "frontend/vite.config.js",
+      "sha": "b2a29098979156a4d29c2c503c4675478c52e47d",
+      "language": "JavaScript",
+      "source_lines": 15,
+      "size_bytes": 353,
+      "notebook": false
+    },
+    {
+      "repository": "aerosmart-airline-reservation",
+      "path": "start.py",
+      "sha": "3f391e51d7c00fd2131e91de79165c5cb52d5772",
+      "language": "Python",
+      "source_lines": 43,
+      "size_bytes": 1683,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/activity.py",
+      "sha": "1efa3645ce4399f766356926d53dc606470f2d09",
+      "language": "Python",
+      "source_lines": 123,
+      "size_bytes": 7347,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/build.py",
+      "sha": "f03950337f21e544ee8ac727f96e28982434f66c",
+      "language": "Python",
+      "source_lines": 1207,
+      "size_bytes": 82288,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/content.py",
+      "sha": "58318ca19303fe9acaff283a5f104e37953daf66",
+      "language": "Python",
+      "source_lines": 326,
+      "size_bytes": 40975,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/make_road_gif.py",
+      "sha": "4008c3329d35212f829803875bd8f545a9f3b46a",
+      "language": "Python",
+      "source_lines": 41,
+      "size_bytes": 2606,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/snake.py",
+      "sha": "82f6af0588bfe61b81e17ed2b31e9b65df4d55dc",
+      "language": "Python",
+      "source_lines": 120,
+      "size_bytes": 8057,
+      "notebook": false
+    },
+    {
+      "repository": "azzaalmousli",
+      "path": "generator/style_snake.py",
+      "sha": "90a9326951f0836a0772716f0f53b125d839b244",
+      "language": "Python",
+      "source_lines": 41,
+      "size_bytes": 3018,
+      "notebook": false
+    },
+    {
+      "repository": "fashion-mnist-cnn",
+      "path": "notebooks/CNN_Image_Classification.ipynb",
+      "sha": "9eb67eaf308f0c31c8db7261a8b2584f09a25198",
+      "language": "Python",
+      "source_lines": 161,
+      "size_bytes": 251302,
+      "code_cells": 23,
+      "notebook": true
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "app.py",
+      "sha": "0dea37e490282c990eaa18fedd53d2b982df816f",
+      "language": "Python",
+      "source_lines": 289,
+      "size_bytes": 11069,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "DB/hotel_reservation.sql",
+      "sha": "7b52c2501bd022d5faf54deb3db997648471923c",
+      "language": "SQL",
+      "source_lines": 121,
+      "size_bytes": 5178,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "DB/insert_values.sql",
+      "sha": "c6464d8d0b619f900fdd8dd390c86551063ea22e",
+      "language": "SQL",
+      "source_lines": 95,
+      "size_bytes": 4441,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "DB/mods.sql",
+      "sha": "23d08330234f98bf0b4d255c688b214e3b6851b6",
+      "language": "SQL",
+      "source_lines": 6,
+      "size_bytes": 193,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "DB/triggers&events.sql",
+      "sha": "426bd32b2664584fa593c749430a48651d8b8c99",
+      "language": "SQL",
+      "source_lines": 82,
+      "size_bytes": 2335,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "static/styles.css",
+      "sha": "b3e3cff887491524a45b7cbe382e8dd0737f44c9",
+      "language": "CSS",
+      "source_lines": 180,
+      "size_bytes": 5045,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/admin.html",
+      "sha": "93ce7026599097a23d85b062774d38b06e3ae268",
+      "language": "HTML",
+      "source_lines": 41,
+      "size_bytes": 1341,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/confirmation.html",
+      "sha": "900b7483d83d8f3dcb474fe266084d317c92bc5a",
+      "language": "HTML",
+      "source_lines": 22,
+      "size_bytes": 984,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/create_reservation.html",
+      "sha": "1539a8ac221ee2d462831bf338b1e5b9cdd48087",
+      "language": "HTML",
+      "source_lines": 54,
+      "size_bytes": 2199,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/index.html",
+      "sha": "8ed4bedc8afe1c1980a2417aed307746075f2b3f",
+      "language": "HTML",
+      "source_lines": 30,
+      "size_bytes": 1131,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/login.html",
+      "sha": "c0651020d4ab430b4929fa38106e3da10ff80c59",
+      "language": "HTML",
+      "source_lines": 19,
+      "size_bytes": 690,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/register.html",
+      "sha": "3039acdc567f222835160290bddf44472934d952",
+      "language": "HTML",
+      "source_lines": 21,
+      "size_bytes": 848,
+      "notebook": false
+    },
+    {
+      "repository": "hotel-reservation-system",
+      "path": "templates/search.html",
+      "sha": "3ef08b3224c4c73491d8b818e8ed450e494e0c94",
+      "language": "HTML",
+      "source_lines": 67,
+      "size_bytes": 2848,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "build.xml",
+      "sha": "6555646f48259d72598c812ee9d8a2437f32383b",
+      "language": "XML",
+      "source_lines": 60,
+      "size_bytes": 3548,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "nbproject/build-impl.xml",
+      "sha": "d87c4d379467ea22dc217a3ced2621bee2b3b7a1",
+      "language": "XML",
+      "source_lines": 1768,
+      "size_bytes": 98935,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "nbproject/project.xml",
+      "sha": "37a340e9f0c08d87151482434ecb31344bb0a243",
+      "language": "XML",
+      "source_lines": 15,
+      "size_bytes": 505,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/client/ChatInterface.java",
+      "sha": "534162be9e13d286bdce5d02a875105799c304c3",
+      "language": "Java",
+      "source_lines": 231,
+      "size_bytes": 11624,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/client/LoginScreen.java",
+      "sha": "421471e4b79342ae182eafb80ecbfe8042b85b46",
+      "language": "Java",
+      "source_lines": 181,
+      "size_bytes": 9726,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/server/ChatMessage.java",
+      "sha": "467c7685efe053bb69736b6d2bcf749fd3035e92",
+      "language": "Java",
+      "source_lines": 23,
+      "size_bytes": 656,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/server/Dispatcher.java",
+      "sha": "4b757999e6358dfd40baf8e6237b503a5a972dfb",
+      "language": "Java",
+      "source_lines": 30,
+      "size_bytes": 963,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/server/SharedBuffer.java",
+      "sha": "2287118d31e08de63df2941df60ddba55b5f4936",
+      "language": "Java",
+      "source_lines": 29,
+      "size_bytes": 897,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/server/StartupInterface.java",
+      "sha": "90769fbfbf3e2d2b075ee22081f8f77a08c8a86c",
+      "language": "Java",
+      "source_lines": 358,
+      "size_bytes": 18122,
+      "notebook": false
+    },
+    {
+      "repository": "java-network-chat-room",
+      "path": "src/chat/server/WorkerThread.java",
+      "sha": "89cca081cc370b0187e808c21ed6dd7284538e11",
+      "language": "Java",
+      "source_lines": 22,
+      "size_bytes": 727,
+      "notebook": false
+    },
+    {
+      "repository": "mlops-cicd-pipeline",
+      "path": "app/features.py",
+      "sha": "0dd6e27cf89faab058f7122a5ae8cfc3dfcc5e0b",
+      "language": "Python",
+      "source_lines": 9,
+      "size_bytes": 338,
+      "notebook": false
+    },
+    {
+      "repository": "mlops-cicd-pipeline",
+      "path": "app/main.py",
+      "sha": "98a5c81c86b8f1cde755498ea54231b1e4bf2271",
+      "language": "Python",
+      "source_lines": 10,
+      "size_bytes": 240,
+      "notebook": false
+    },
+    {
+      "repository": "mlops-cicd-pipeline",
+      "path": "Dockerfile",
+      "sha": "9e0af7f3468932bf975125a02a4cff700f44981a",
+      "language": "Dockerfile",
+      "source_lines": 7,
+      "size_bytes": 233,
+      "notebook": false
+    },
+    {
+      "repository": "mlops-cicd-pipeline",
+      "path": "smoke_test.py",
+      "sha": "a826c0e98518f6ed608be943ebdfd926acdcc876",
+      "language": "Python",
+      "source_lines": 10,
+      "size_bytes": 237,
+      "notebook": false
+    },
+    {
+      "repository": "mlops-cicd-pipeline",
+      "path": "tests/test_features.py",
+      "sha": "7286ada482b1018b89be400c588923904f005c65",
+      "language": "Python",
+      "source_lines": 19,
+      "size_bytes": 595,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "app/app.py",
+      "sha": "dcf863cac6cf9a88366c2b673ebb9cb696756b7b",
+      "language": "Python",
+      "source_lines": 61,
+      "size_bytes": 2431,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "app/ml_pipeline.py",
+      "sha": "a2a5e277eebe7b479630d40bf6f15a85227d543c",
+      "language": "Python",
+      "source_lines": 98,
+      "size_bytes": 4317,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "notebooks/eda-and-preprocessing.ipynb",
+      "sha": "b88083cb67225845c019aa3fe0f6bdfcb7521839",
+      "language": "Python",
+      "source_lines": 197,
+      "size_bytes": 554722,
+      "code_cells": 27,
+      "notebook": true
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "notebooks/global-model.ipynb",
+      "sha": "5749ebf548ee1550478dc613429ad95de776d97d",
+      "language": "Python",
+      "source_lines": 536,
+      "size_bytes": 1146350,
+      "code_cells": 42,
+      "notebook": true
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "src/API_data_retriever.py",
+      "sha": "982ffdf857383fe1058bde9abe35c371d5163a4c",
+      "language": "Python",
+      "source_lines": 57,
+      "size_bytes": 2491,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "src/ID_extractor.py",
+      "sha": "dfb3f8f862e00dfd9ebac1b9060a93a9f840f91f",
+      "language": "Python",
+      "source_lines": 11,
+      "size_bytes": 477,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "src/Merger.py",
+      "sha": "33c25b42d67f47005c271f8577e73d661ad27fbf",
+      "language": "Python",
+      "source_lines": 33,
+      "size_bytes": 1397,
+      "notebook": false
+    },
+    {
+      "repository": "movie-recommendation-ml",
+      "path": "src/Type_Caster.py",
+      "sha": "541a92e5988326b822f40a2edd722a2d72e10296",
+      "language": "Python",
+      "source_lines": 22,
+      "size_bytes": 821,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "cloudflare/neon-schema.sql",
+      "sha": "40a7c6bcfd98521dddaf3699786cc55eb0d82d5b",
+      "language": "SQL",
+      "source_lines": 5,
+      "size_bytes": 1278,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "Dockerfile",
+      "sha": "079dea6b76b452d8bf9d12157e10a6185d352d49",
+      "language": "Dockerfile",
+      "source_lines": 13,
+      "size_bytes": 319,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "launch.cjs",
+      "sha": "2959f95691af1e55de35bae0e743b7f88e45a218",
+      "language": "JavaScript",
+      "source_lines": 11,
+      "size_bytes": 1340,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "neon.ts",
+      "sha": "22b8e2046e45395037ac9c58b63eeee4ffd9c4f6",
+      "language": "TypeScript",
+      "source_lines": 19,
+      "size_bytes": 550,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "scripts/migrate-neon.cjs",
+      "sha": "b61e6a3d39f244b98989812018154933d6543bae",
+      "language": "JavaScript",
+      "source_lines": 8,
+      "size_bytes": 1031,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/admin.css",
+      "sha": "a107fc70d5f01d11880ceabe7f33800f9a86fc9b",
+      "language": "CSS",
+      "source_lines": 1,
+      "size_bytes": 3063,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/admin.html",
+      "sha": "192f621a7fb56c744bb5d5010625e5ff22591847",
+      "language": "HTML",
+      "source_lines": 1,
+      "size_bytes": 1730,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/admin.js",
+      "sha": "a4d822a959cbb4123cc7de98ed9f9def20fc49b3",
+      "language": "JavaScript",
+      "source_lines": 19,
+      "size_bytes": 5937,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/app.js",
+      "sha": "22b29943d56f3a7aefb99acbdfc6ac5dbb83d993",
+      "language": "JavaScript",
+      "source_lines": 120,
+      "size_bytes": 24573,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/avatar.js",
+      "sha": "30681bec9ebb8c07295e65a913c5fce5082272ce",
+      "language": "JavaScript",
+      "source_lines": 11,
+      "size_bytes": 3377,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/experience.css",
+      "sha": "d1c9dc2de0b852717d9b366bb4d54e8949dc40eb",
+      "language": "CSS",
+      "source_lines": 6,
+      "size_bytes": 9155,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/experience.js",
+      "sha": "acf85f4f712163732d75621782a00faef5722000",
+      "language": "JavaScript",
+      "source_lines": 28,
+      "size_bytes": 5505,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/form-helpers.js",
+      "sha": "4040bdcfd0c36ea9931578e5b113af77a5bb2b4f",
+      "language": "JavaScript",
+      "source_lines": 3,
+      "size_bytes": 875,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/index.html",
+      "sha": "787fb402ef2ee1707c055adaca570e9dc2b2487c",
+      "language": "HTML",
+      "source_lines": 44,
+      "size_bytes": 14270,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/realistic.css",
+      "sha": "f4020a34c094aff92a57f8b5f3641c8fe50d8be8",
+      "language": "CSS",
+      "source_lines": 22,
+      "size_bytes": 17564,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/realistic.js",
+      "sha": "7d0daa0d9574d508f0c67d7f29f832718d43426a",
+      "language": "JavaScript",
+      "source_lines": 101,
+      "size_bytes": 19796,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/server.js",
+      "sha": "6d53b2805eca128bb378940f5e5836e24c204c66",
+      "language": "JavaScript",
+      "source_lines": 73,
+      "size_bytes": 17665,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "site/styles.css",
+      "sha": "d18d98fb4165b63a950f0945325894c619b87ebd",
+      "language": "CSS",
+      "source_lines": 71,
+      "size_bytes": 20683,
+      "notebook": false
+    },
+    {
+      "repository": "pizzasuna",
+      "path": "Start-Pizzasuna.cmd",
+      "sha": "e499df3fbf508ba9832b9784166866b5f0ca2627",
+      "language": "Batchfile",
+      "source_lines": 4,
+      "size_bytes": 63,
+      "notebook": false
+    },
+    {
+      "repository": "smart-chatbot",
+      "path": "project.py",
+      "sha": "477a07ce730374af67b4b7cfac7f8995580b536e",
+      "language": "Python",
+      "source_lines": 195,
+      "size_bytes": 7338,
+      "notebook": false
+    },
+    {
+      "repository": "the-cozy-corner",
+      "path": "index.html",
+      "sha": "80032245858d09eec9944d812fa8708a3da60d81",
+      "language": "HTML",
+      "source_lines": 57,
+      "size_bytes": 11860,
+      "notebook": false
+    },
+    {
+      "repository": "the-cozy-corner",
+      "path": "script.js",
+      "sha": "de8eb009ad8642b4b16a26f3c8329e0b8d227f18",
+      "language": "JavaScript",
+      "source_lines": 113,
+      "size_bytes": 5169,
+      "notebook": false
+    },
+    {
+      "repository": "the-cozy-corner",
+      "path": "styles.css",
+      "sha": "44ac10649384e2cb9c4dbd29aa0f9425a228f188",
+      "language": "CSS",
+      "source_lines": 14,
+      "size_bytes": 12713,
+      "notebook": false
+    }
+  ],
+  "counted_file_count": 104,
+  "notebook_code_cells": 92,
+  "notebook_code_lines": 894,
+  "skipped_tree_entries_by_reason": {
+    "unsupported/non-source file type": 295,
+    "excluded directory": 32,
+    "generated/dependency/lock file pattern": 1
+  },
+  "github_linguist_bytes": {
+    "Jupyter Notebook": 1952374,
+    "Python": 222294,
+    "Java": 42715,
+    "HTML": 38469,
+    "JavaScript": 37595,
+    "CSS": 21193,
+    "Dockerfile": 552,
+    "TypeScript": 550,
+    "Procfile": 70,
+    "Batchfile": 63
+  },
+  "github_linguist_byte_percentages": {
+    "Jupyter Notebook": 84.3039,
+    "Python": 9.5987,
+    "Java": 1.8444,
+    "HTML": 1.6611,
+    "JavaScript": 1.6234,
+    "CSS": 0.9151,
+    "Dockerfile": 0.0238,
+    "TypeScript": 0.0237,
+    "Procfile": 0.003,
+    "Batchfile": 0.0027
+  }
+}
