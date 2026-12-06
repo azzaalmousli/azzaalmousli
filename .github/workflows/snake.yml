@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, preview-v22]
-    paths: [".github/workflows/snake.yml"]
+    paths: [".github/workflows/snake.yml", "generator/style_snake.py"]
 
 permissions:
   contents: write
