@@ -1,0 +1,48 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, preview-v22]
+    paths: [".github/workflows/snake.yml", "generator/style_snake.py", "generator/snake.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository (style_snake.py lives in it)
+        uses: actions/checkout@v4
+
+      - name: Generate contribution graph snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Azzaalmousli
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#4cc9f0&color_dots=#2d1b4e,#5b2a6e,#7d3770,#a23e6c,#f2c94c
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#4cc9f0&color_dots=#2d1b4e,#5b2a6e,#7d3770,#a23e6c,#f2c94c
+
+      - name: Add profile background
+        run: python generator/style_snake.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
+
+      - name: Draw the real snake (falls back to the snk version if this fails)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python generator/snake.py dist || echo "keeping the snk snake"
+
+      - name: Publish SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
