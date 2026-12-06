@@ -21,9 +21,7 @@
 
 <div align="center" dir="rtl"><a href="https://github.com/Azzaalmousli/aerosmart-airline-reservation"><img src="assets/ar/card-01.svg" width="50%" align="top" alt="المستوى 01 · AeroSmart: نظام لحجز الطيران: البحث عن الرحلات والحجز والإلغاء والدفع، مع مساعد ذكي يفهم نية المستخدم. واجهة React وواجهة Flask REST وقاعدة MySQL بإجراءات مخزّنة. React · Vite · JavaScript · Python · Flask · MySQL · REST · Swagger."/></a><a href="https://github.com/Azzaalmousli/movie-recommendation-ml"><img src="assets/ar/card-02.svg" width="50%" align="top" alt="المستوى 02 · Movie Recommendation: نظام توصية أفلام أنجزه ثلاثة طلاب لمقرر تعلّم الآلة. يقارن ستة نماذج بميزات TF-IDF والتحقق LOOCV، وتظهر أفضل N توصية في تطبيق Streamlit. Python · Scikit-learn · Pandas · NumPy · Streamlit · Jupyter."/></a></div>
 
-
 <div align="center" dir="rtl"><a href="https://github.com/Azzaalmousli/mlops-cicd-pipeline"><img src="assets/ar/card-03.svg" width="50%" align="top" alt="المستوى 03 · MLOps CI/CD Pipeline: خدمة FastAPI خلف خط CI كامل: عند كل دفع تعمل Pytest وFlake8 وبناء Docker ثم اختبار دخان للمسار /predict. الواجهة عرض تجريبي حتمي وليست نموذجًا مدرَّبًا. Python · FastAPI · Uvicorn · Pytest · Flake8 · Docker · GitHub Actions."/></a><a href="https://github.com/Azzaalmousli/fashion-mnist-cnn"><img src="assets/ar/card-04.svg" width="50%" align="top" alt="المستوى 04 · Fashion-MNIST CNN: يقارن CNN بسيطة (نحو 225 ألف معامل) بـ CNN بنمط VGG (نحو 871 ألفًا) على Fashion-MNIST: دقة الاختبار 90.32% و91.61%، مع مصفوفات الارتباك ومنحنيات التدريب. Python · TensorFlow · Keras · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter."/></a></div>
-
 
 <div align="center" dir="rtl"><a href="https://github.com/Azzaalmousli/hotel-reservation-system"><img src="assets/ar/card-05.svg" width="50%" align="top" alt="المستوى 05 · Hotel Reservation System: نظام حجز فندقي بصلاحيات للضيف وللمدير: يبحث الضيوف عن الغرف حسب التاريخ ويحجزونها، ويدير المديرون الحجوزات. تمنع قاعدة MySQL بقيودها ومحفّزاتها تداخل الحجوزات. Python · Flask · MySQL · Jinja2 · HTML · CSS."/></a><a href="https://github.com/Azzaalmousli/java-network-chat-room"><img src="assets/ar/card-06.svg" width="50%" align="top" alt="المستوى 06 · Java Network Chat Room: دردشة TCP متزامنة متعددة العملاء بواجهات Swing للعميل وللخادم. بنية المنتِج والمستهلِك وخيوط عاملة لتسجيل الدخول والبث الفوري وتتبّع المستخدمين النشطين. Java · TCP Sockets · Multithreading · Swing · NetBeans."/></a></div>
 
@@ -57,11 +55,11 @@
 
 <div dir="rtl"><img src="assets/ar/act-stats.svg" width="100%" align="top" alt="الإحصاءات واللغات"/></div>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Azzaalmousli&show_icons=true&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&icon_color=b99ae0&ring_color=ffb3e6&locale=ar" width="49.5%" alt="بطاقة إحصاءات GitHub للحساب Azzaalmousli"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzaalmousli&layout=compact&langs_count=6&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&locale=ar" width="49.5%" alt="أكثر اللغات استخدامًا على GitHub للحساب Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="بطاقة إحصاءات GitHub للحساب Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="أكثر اللغات استخدامًا على GitHub للحساب Azzaalmousli"/></div>
 
 <div dir="rtl"><img src="assets/ar/act-graph.svg" width="100%" align="top" alt="مخطط المساهمات"/></div>
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Azzaalmousli&bg_color=231952&color=ffb3e6&line=b99ae0&point=fff4ff&area=true&area_color=b99ae0&hide_border=true" width="100%" alt="مخطط نشاط المساهمات على GitHub للحساب Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-activity.svg" width="100%" alt="مخطط نشاط المساهمات على GitHub للحساب Azzaalmousli"/></div>
 
 <div dir="rtl"><a href="https://github.com/Azzaalmousli"><img src="assets/ar/act-more.svg" width="100%" align="top" alt="شاهد كل شيء على حسابي في GitHub"/></a></div>
 

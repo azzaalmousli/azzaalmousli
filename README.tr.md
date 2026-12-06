@@ -21,9 +21,7 @@
 
 <div align="center"><a href="https://github.com/Azzaalmousli/aerosmart-airline-reservation"><img src="assets/tr/card-01.svg" width="50%" align="top" alt="Sv. 01 · AeroSmart: Uçak rezervasyon sistemi: uçuş arama, rezervasyon, iptal ve ödeme; kullanıcının niyetini anlayan bir yapay zekâ asistanı. React arayüzü, Flask REST API, saklı yordamlı MySQL. React · Vite · JavaScript · Python · Flask · MySQL · REST · Swagger."/></a><a href="https://github.com/Azzaalmousli/movie-recommendation-ml"><img src="assets/tr/card-02.svg" width="50%" align="top" alt="Sv. 02 · Movie Recommendation: Makine Öğrenmesi dersi için üç kişilik ekiple geliştirilen film öneri sistemi. Altı modeli TF-IDF özellikleri ve LOOCV ile karşılaştırır; ilk N öneri Streamlit uygulamasında. Python · Scikit-learn · Pandas · NumPy · Streamlit · Jupyter."/></a></div>
 
-
 <div align="center"><a href="https://github.com/Azzaalmousli/mlops-cicd-pipeline"><img src="assets/tr/card-03.svg" width="50%" align="top" alt="Sv. 03 · MLOps CI/CD Pipeline: Tam bir CI hattının arkasındaki FastAPI servisi: her push'ta Pytest, Flake8 ve Docker derlemesi çalışır, ardından /predict duman testi yapılır. API deterministik bir demodur, eğitilmiş model değildir. Python · FastAPI · Uvicorn · Pytest · Flake8 · Docker · GitHub Actions."/></a><a href="https://github.com/Azzaalmousli/fashion-mnist-cnn"><img src="assets/tr/card-04.svg" width="50%" align="top" alt="Sv. 04 · Fashion-MNIST CNN: Fashion-MNIST'te basit CNN'i (~225 bin parametre) VGG benzeri CNN ile (~871 bin) karşılaştırır: test doğruluğu %90,32 ve %91,61; karışıklık matrisleri ve eğitim eğrileri. Python · TensorFlow · Keras · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter."/></a></div>
-
 
 <div align="center"><a href="https://github.com/Azzaalmousli/hotel-reservation-system"><img src="assets/tr/card-05.svg" width="50%" align="top" alt="Sv. 05 · Hotel Reservation System: Misafir ve yönetici rolleriyle otel rezervasyon sistemi: misafirler tarihe göre oda arayıp rezervasyon yapar, yöneticiler rezervasyonları yönetir. Kısıtlamalı ve tetikleyicili MySQL şeması çakışmaları engeller. Python · Flask · MySQL · Jinja2 · HTML · CSS."/></a><a href="https://github.com/Azzaalmousli/java-network-chat-room"><img src="assets/tr/card-06.svg" width="50%" align="top" alt="Sv. 06 · Java Network Chat Room: Swing arayüzlü istemci ve sunuculu eşzamanlı çok istemcili TCP sohbeti. Üretici-tüketici yapısı ve işçi iş parçacıkları; giriş, anlık yayın ve aktif kullanıcı takibi. Java · TCP Sockets · Multithreading · Swing · NetBeans."/></a></div>
 
@@ -57,11 +55,11 @@
 
 <div><img src="assets/tr/act-stats.svg" width="100%" align="top" alt="İstatistikler ve Diller"/></div>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Azzaalmousli&show_icons=true&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&icon_color=b99ae0&ring_color=ffb3e6&locale=tr" width="49.5%" alt="Azzaalmousli için GitHub istatistik kartı"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzaalmousli&layout=compact&langs_count=6&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&locale=tr" width="49.5%" alt="Azzaalmousli'nin GitHub'da en çok kullandığı diller"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="Azzaalmousli için GitHub istatistik kartı"/><img src="assets/github-languages.svg" width="49.5%" alt="Azzaalmousli'nin GitHub'da en çok kullandığı diller"/></div>
 
 <div><img src="assets/tr/act-graph.svg" width="100%" align="top" alt="Katkı Grafiği"/></div>
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Azzaalmousli&bg_color=231952&color=ffb3e6&line=b99ae0&point=fff4ff&area=true&area_color=b99ae0&hide_border=true" width="100%" alt="Azzaalmousli için GitHub katkı etkinliği grafiği"/></div>
+<div align="center"><img src="assets/github-activity.svg" width="100%" alt="Azzaalmousli için GitHub katkı etkinliği grafiği"/></div>
 
 <div><a href="https://github.com/Azzaalmousli"><img src="assets/tr/act-more.svg" width="100%" align="top" alt="Her şeyi GitHub profilimde görün"/></a></div>
 

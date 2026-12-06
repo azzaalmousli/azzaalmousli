@@ -21,9 +21,7 @@
 
 <div align="center"><a href="https://github.com/Azzaalmousli/aerosmart-airline-reservation"><img src="assets/card-01.svg" width="50%" align="top" alt="Lv. 01 · AeroSmart: Airline booking system: search, book, cancel and pay for flights, plus an AI assistant that interprets user intent. React front end, Flask REST API, MySQL with stored procedures. React · Vite · JavaScript · Python · Flask · MySQL · REST · Swagger."/></a><a href="https://github.com/Azzaalmousli/movie-recommendation-ml"><img src="assets/card-02.svg" width="50%" align="top" alt="Lv. 02 · Movie Recommendation: Movie recommender built by a team of three for a Machine Learning course. Compares six models with TF-IDF features and leave-one-out validation; Top-N results in a Streamlit app. Python · Scikit-learn · Pandas · NumPy · Streamlit · Jupyter."/></a></div>
 
-
 <div align="center"><a href="https://github.com/Azzaalmousli/mlops-cicd-pipeline"><img src="assets/card-03.svg" width="50%" align="top" alt="Lv. 03 · MLOps CI/CD Pipeline: FastAPI service behind a full CI pipeline: every push runs Pytest, Flake8 and a Docker build, then smoke-tests /predict. The API is a deterministic demo, not a trained model. Python · FastAPI · Uvicorn · Pytest · Flake8 · Docker · GitHub Actions."/></a><a href="https://github.com/Azzaalmousli/fashion-mnist-cnn"><img src="assets/card-04.svg" width="50%" align="top" alt="Lv. 04 · Fashion-MNIST CNN: Compares a simple CNN (about 225K parameters) with a VGG-like CNN (about 871K) on Fashion-MNIST: 90.32% vs 91.61% test accuracy, with confusion matrices and training curves. Python · TensorFlow · Keras · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter."/></a></div>
-
 
 <div align="center"><a href="https://github.com/Azzaalmousli/hotel-reservation-system"><img src="assets/card-05.svg" width="50%" align="top" alt="Lv. 05 · Hotel Reservation System: Hotel reservation system with guest and admin roles: guests search rooms by date and book, admins manage bookings. A MySQL schema with constraints and triggers prevents overlaps. Python · Flask · MySQL · Jinja2 · HTML · CSS."/></a><a href="https://github.com/Azzaalmousli/java-network-chat-room"><img src="assets/card-06.svg" width="50%" align="top" alt="Lv. 06 · Java Network Chat Room: Concurrent multi-client TCP chat with Swing client and server interfaces. A producer-consumer design with worker threads handles login, real-time broadcast and active-user tracking. Java · TCP Sockets · Multithreading · Swing · NetBeans."/></a></div>
 
@@ -57,11 +55,11 @@
 
 <div><img src="assets/act-stats.svg" width="100%" align="top" alt="Stats &amp; Top Languages"/></div>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Azzaalmousli&show_icons=true&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&icon_color=b99ae0&ring_color=ffb3e6&locale=en" width="49.5%" alt="GitHub stats card for Azzaalmousli"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzaalmousli&layout=compact&langs_count=6&hide_border=true&bg_color=231952&title_color=ffb3e6&text_color=fff4ff&locale=en" width="49.5%" alt="Most used languages on GitHub for Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-stats.svg" width="49.5%" alt="GitHub stats card for Azzaalmousli"/><img src="assets/github-languages.svg" width="49.5%" alt="Most used languages on GitHub for Azzaalmousli"/></div>
 
 <div><img src="assets/act-graph.svg" width="100%" align="top" alt="Contribution Graph"/></div>
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Azzaalmousli&bg_color=231952&color=ffb3e6&line=b99ae0&point=fff4ff&area=true&area_color=b99ae0&hide_border=true" width="100%" alt="GitHub contribution activity graph for Azzaalmousli"/></div>
+<div align="center"><img src="assets/github-activity.svg" width="100%" alt="GitHub contribution activity graph for Azzaalmousli"/></div>
 
 <div><a href="https://github.com/Azzaalmousli"><img src="assets/act-more.svg" width="100%" align="top" alt="See everything on my GitHub profile"/></a></div>
 

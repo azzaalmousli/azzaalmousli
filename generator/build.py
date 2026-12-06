@@ -221,10 +221,8 @@ def svg(w, h, body, defs="", bg=True, vines=False):
 
 # ------------------------------------------------------------------ pixel-art building blocks
 def spark(cx, cy, r, f=LILAC, animate=True):
-    k = r * .3
-    cx = mir(cx)
-    cls = f' class="tw" style="{dly()}"' if animate else ""
-    return (f'<path{cls} d="M{f1(cx)} {f1(cy-r)}L{f1(cx+k)} {f1(cy-k)}L{f1(cx+r)} {f1(cy)}L{f1(cx+k)} {f1(cy+k)}L{f1(cx)} {f1(cy+r)}L{f1(cx-k)} {f1(cy+k)}L{f1(cx-r)} {f1(cy)}L{f1(cx-k)} {f1(cy-k)}Z" fill="{f}"/>')
+    # Keep the README artwork clean: no decorative sparkle/star glyphs.
+    return ""
 
 
 def pixmap(rows, pal, x, y, px=4, extra=""):
@@ -292,7 +290,7 @@ def ribbon(x, y, text, w=None, sz=18, ic=None):
 
 
 def stars(rnd, x0, y0, x1, y1, n):
-    return "".join(f'<circle class="tw" style="animation-delay:{rnd.random()*3:.2f}s;animation-duration:{2+rnd.random()*2:.1f}s" cx="{rnd.randint(x0, x1)}" cy="{rnd.randint(y0, y1)}" r="{rnd.choice([1.2,1.6,2,2.4])}" fill="#f3d9ff"/>' for _ in range(n))
+    return ""
 
 
 def fade_art(a, x, y, w, h, side, cid):
@@ -1352,15 +1350,15 @@ def build_readme(code):
         out.append(f'<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="{raw}/github-contribution-grid-snake-dark.svg"><img src="{raw}/github-contribution-grid-snake.svg" width="100%" alt="{AL["snake_alt"]}"/></picture></div>')
     cards = []
     if A["stats"]:
-        cards.append(f'<img src="https://github-readme-stats.vercel.app/api?username={u}&show_icons=true&hide_border=true&bg_color={col["bg"]}&title_color={col["title"]}&text_color={col["text"]}&icon_color={col["icon"]}&ring_color={col["title"]}&locale={code}" width="49.5%" alt="{AL["stats_alt"]}"/>')
+        cards.append(f'<img src="assets/github-stats.svg" width="49.5%" alt="{AL["stats_alt"]}"/>')
     if A["top_langs"]:
-        cards.append(f'<img src="https://github-readme-stats.vercel.app/api/top-langs/?username={u}&layout=compact&langs_count={A["langs_count"]}&hide_border=true&bg_color={col["bg"]}&title_color={col["title"]}&text_color={col["text"]}&locale={code}" width="49.5%" alt="{AL["langs_alt"]}"/>')
+        cards.append(f'<img src="assets/github-languages.svg" width="49.5%" alt="{AL["langs_alt"]}"/>')
     if cards:
         out.append(row(img(f"{p}act-stats.svg", AC["stats"])))
         out.append(f'<div align="center">{"".join(cards)}</div>')
     if A["contribution_graph"]:
         out.append(row(img(f"{p}act-graph.svg", AC["graph"])))
-        out.append(f'<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username={u}&bg_color={col["bg"]}&color={col["title"]}&line={col["line"]}&point={col["point"]}&area=true&area_color={col["line"]}&hide_border=true" width="100%" alt="{AL["graph_alt"]}"/></div>')
+        out.append(f'<div align="center"><img src="assets/github-activity.svg" width="100%" alt="{AL["graph_alt"]}"/></div>')
     out.append(row(img(f"{p}act-more.svg", AC["more"], "100%", gh)))
     out.append(row(img(f"{p}divider.svg", "") + "<br/><br/><br/>"))
     out.append(head("contact"))
