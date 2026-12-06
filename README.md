@@ -53,7 +53,7 @@
 
 <div><img src="assets/act-snake.svg" width="100%" align="top" alt="Contribution Snake"/></div>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake: my GitHub contribution graph as a snake eating the contributions"/></picture></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake: my GitHub contribution graph as a snake eating the contributions"/></div>
 
 <div><img src="assets/act-stats.svg" width="100%" align="top" alt="Stats &amp; Top Languages"/></div>
 
@@ -69,6 +69,6 @@
 
 <div><a id="contact" name="contact"></a><img src="assets/head-contact.svg" width="100%" align="top" alt="Let's Connect — Collaboration, opportunities or a tech chat"/></div>
 
-<div><a href="https://www.linkedin.com/in/azaa-almousli-4227872b8"><img src="assets/btn-linkedin.svg" width="25.87%" align="top" alt="linkedin linkedin.com/in/azaa-almousli"/></a><a href="mailto:azzamousli123@gmail.com"><img src="assets/btn-email.svg" width="25.48%" align="top" alt="email azzamousli123@gmail.com"/></a><a href="https://github.com/Azzaalmousli"><img src="assets/btn-github.svg" width="25.17%" align="top" alt="github github.com/Azzaalmousli"/></a><a href="#top"><img src="assets/btn-top.svg" width="23.41%" align="top" alt="top Back to top"/></a></div>
+<div><a href="https://www.linkedin.com/in/azaa-almousli-4227872b8"><img src="assets/btn-linkedin.svg" width="25%" align="top" alt="linkedin linkedin.com/in/azaa-almousli"/></a><a href="mailto:azzamousli123@gmail.com"><img src="assets/btn-email.svg" width="25%" align="top" alt="email azzamousli123@gmail.com"/></a><a href="https://github.com/Azzaalmousli"><img src="assets/btn-github.svg" width="25%" align="top" alt="github github.com/Azzaalmousli"/></a><a href="#top"><img src="assets/btn-top.svg" width="25%" align="top" alt="top Back to top"/></a></div>
 
 <div><img src="assets/footer.svg" width="100%" align="top" alt="Thanks for visiting! Code. Learn. Build. Grow."/></div>

@@ -53,7 +53,7 @@
 
 <div dir="rtl"><img src="assets/ar/act-snake.svg" width="100%" align="top" alt="ثعبان المساهمات"/></div>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake.svg" width="100%" alt="ثعبان المساهمات: مخطط مساهماتي على GitHub كثعبان يلتهم المساهمات"/></picture></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Azzaalmousli/Azzaalmousli/output/github-contribution-grid-snake-dark.svg" width="100%" alt="ثعبان المساهمات: مخطط مساهماتي على GitHub كثعبان يلتهم المساهمات"/></div>
 
 <div dir="rtl"><img src="assets/ar/act-stats.svg" width="100%" align="top" alt="الإحصاءات واللغات"/></div>
 
@@ -69,6 +69,6 @@
 
 <div dir="rtl"><a id="contact" name="contact"></a><img src="assets/ar/head-contact.svg" width="100%" align="top" alt="لنتواصل — للتعاون أو الفرص أو دردشة تقنية"/></div>
 
-<div dir="rtl"><a href="https://www.linkedin.com/in/azaa-almousli-4227872b8"><img src="assets/ar/btn-linkedin.svg" width="25.87%" align="top" alt="linkedin linkedin.com/in/azaa-almousli"/></a><a href="mailto:azzamousli123@gmail.com"><img src="assets/ar/btn-email.svg" width="25.48%" align="top" alt="email azzamousli123@gmail.com"/></a><a href="https://github.com/Azzaalmousli"><img src="assets/ar/btn-github.svg" width="25.17%" align="top" alt="github github.com/Azzaalmousli"/></a><a href="#top"><img src="assets/ar/btn-top.svg" width="23.41%" align="top" alt="top العودة للأعلى"/></a></div>
+<div dir="rtl"><a href="https://www.linkedin.com/in/azaa-almousli-4227872b8"><img src="assets/ar/btn-linkedin.svg" width="25%" align="top" alt="linkedin linkedin.com/in/azaa-almousli"/></a><a href="mailto:azzamousli123@gmail.com"><img src="assets/ar/btn-email.svg" width="25%" align="top" alt="email azzamousli123@gmail.com"/></a><a href="https://github.com/Azzaalmousli"><img src="assets/ar/btn-github.svg" width="25%" align="top" alt="github github.com/Azzaalmousli"/></a><a href="#top"><img src="assets/ar/btn-top.svg" width="25%" align="top" alt="top العودة للأعلى"/></a></div>
 
 <div dir="rtl"><img src="assets/ar/footer.svg" width="100%" align="top" alt="شكرًا لزيارتك! برمج. تعلّم. ابنِ. تقدّم."/></div>

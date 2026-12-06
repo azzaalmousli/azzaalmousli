@@ -1205,8 +1205,6 @@ def build_activity(L):
         txt = ac[key]
         r, w = ribbon(30, 10, txt, None, 18, ic)
         body = pxbox(10, 4, 880, 54, "url(#navy)", LILAC, 3, 6) + r
-        sn = "".join(f'<rect x="{f1(mir(560 + i * 14))}" y="{20 + (6 if i % 2 else 0)}" width="12" height="12" fill="{ACC if i == 9 else LILAC}"/>' for i in range(10))
-        body += f'<g class="dr" opacity=".9">{sn}</g>' + stars(random.Random(2 + len(key)), 400, 10, 860, 48, 8)
         put(f"act-{key}.svg", svg(900, 62, body))
     more = ac["more"]
     bw = tw(more, 18, True) * 0.95 + 90
@@ -1222,31 +1220,25 @@ def contact_items(L):
 
 
 def contact_widths():
-    base = [max(70 + tw(contact_items(L_)[i][1], 14, True) * 0.95 + 24 for L_ in LANGS.values()) for i in range(4)]
-    k = 900 / sum(base)
-    return [b * k for b in base]
+    return [225.0] * 4
 
 
 def contact_pcts():
-    p = [int(w / 9 * 100) / 100 for w in contact_widths()]
-    p[-1] = round(p[-1] - 0.05, 2)
-    return p
+    return [25.0] * 4
 
 
 def build_contact(L):
     global CW
     for (name_, label, ic, colr, _), TWd in zip(contact_items(L), contact_widths()):
-        if name_ == "top":
-            TWd = 232  # match the rendered height of the neighboring contact tiles
         CW = TWd
         s = fit(label, 14, TWd - 70 - 14, True, 10)
         body = (pxbox(8, 6, TWd - 16, 58, "url(#navy)", LILAC, 3, 6) + pxbox(8, 6, TWd - 16, 58, "none", ACC, 2.5, 6, f' class="pu" style="{dly()}"')
                 + rect(20, 17, 36, 36, 9, colr))
         if ic: body += icon(ic, f1(38 - 11), 24, 22, "#fff")
         elif name_ == "top":
-            body += f'<path d="M{f1(mir(TWd / 2 - 38))} 43V29M{f1(mir(TWd / 2 - 31))} 35L{f1(mir(TWd / 2 - 38))} 28L{f1(mir(TWd / 2 - 45))} 35" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
+            body += f'<path d="M{f1(mir(38))} 43V29M{f1(mir(31))} 35L{f1(mir(38))} 28L{f1(mir(45))} 35" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
         else: body += f'<path d="M{f1(mir(38))} 43V29M{f1(mir(31))} 35L{f1(mir(38))} 28L{f1(mir(45))} 35" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
-        body += T(TWd / 2 - 10 if name_ == "top" else 66, 40, label, s, CT, "bold")
+        body += T(66, 40, label, s, CT, "bold")
         put(f"btn-{name_}.svg", svg(round(TWd), 70, body))
     CW = 900
     fa = art(ART["footer"], 3)
@@ -1347,7 +1339,7 @@ def build_readme(code):
     if A["snake"]:
         raw = f"https://raw.githubusercontent.com/{u}/{u}/output"
         out.append(row(img(f"{p}act-snake.svg", AC["snake"])))
-        out.append(f'<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="{raw}/github-contribution-grid-snake-dark.svg"><img src="{raw}/github-contribution-grid-snake.svg" width="100%" alt="{AL["snake_alt"]}"/></picture></div>')
+        out.append(f'<div align="center"><img src="{raw}/github-contribution-grid-snake-dark.svg" width="100%" alt="{AL["snake_alt"]}"/></div>')
     cards = []
     if A["stats"]:
         cards.append(f'<img src="assets/github-stats.svg" width="49.5%" alt="{AL["stats_alt"]}"/>')

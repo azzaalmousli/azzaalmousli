@@ -28,6 +28,9 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#d6479f&color_dots=#efe4fa,#d9c2f3,#b99ae0,#8f67bf,#6d4aa0
             dist/github-contribution-grid-snake-dark.svg?color_snake=#ffb3e6&color_dots=#2a2470,#4b3a8f,#8f67bf,#b99ae0,#f3c6f1
 
+      - name: Add profile background
+        run: python generator/style_snake.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
+
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
