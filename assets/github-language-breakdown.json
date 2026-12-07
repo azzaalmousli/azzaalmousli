@@ -1,6 +1,6 @@
 {
   "account": "Azzaalmousli",
-  "generated_at_utc": "2026-12-06T13:00:57+00:00",
+  "generated_at_utc": "2026-12-07T11:42:32+00:00",
   "method": {
     "repositories": "All public repositories owned by the account, across every API page; forks excluded.",
     "source_unit": "Nonblank physical source lines. Blank-only lines are ignored; comments remain source lines.",
@@ -119,7 +119,7 @@
       "name": "azzaalmousli",
       "full_name": "azzaalmousli/azzaalmousli",
       "default_branch": "main",
-      "tree_sha": "b188b647c283d5192479a16c415ec119367fc9a4",
+      "tree_sha": "b7cca6a1ddf3126bbb418036ac5390ceafbae5ec",
       "fork": false,
       "private": false
     },
@@ -1163,13 +1163,13 @@
   "notebook_code_cells": 92,
   "notebook_code_lines": 894,
   "skipped_tree_entries_by_reason": {
-    "unsupported/non-source file type": 296,
+    "unsupported/non-source file type": 294,
     "excluded directory": 32,
     "generated/dependency/lock file pattern": 1
   },
   "github_linguist_bytes": {
     "Jupyter Notebook": 1952374,
-    "Python": 222294,
+    "Python": 236924,
     "Java": 42715,
     "HTML": 38469,
     "JavaScript": 37595,
@@ -1180,14 +1180,14 @@
     "Batchfile": 63
   },
   "github_linguist_byte_percentages": {
-    "Jupyter Notebook": 84.3039,
-    "Python": 9.5987,
-    "Java": 1.8444,
-    "HTML": 1.6611,
-    "JavaScript": 1.6234,
-    "CSS": 0.9151,
-    "Dockerfile": 0.0238,
-    "TypeScript": 0.0237,
+    "Jupyter Notebook": 83.7747,
+    "Python": 10.1662,
+    "Java": 1.8329,
+    "HTML": 1.6507,
+    "JavaScript": 1.6132,
+    "CSS": 0.9094,
+    "Dockerfile": 0.0237,
+    "TypeScript": 0.0236,
     "Procfile": 0.003,
     "Batchfile": 0.0027
   }
